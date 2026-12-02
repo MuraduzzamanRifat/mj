@@ -53,14 +53,14 @@ gtag('config', 'G-KVC10TQP39');
 }
 </script>
 <style>
-  :root { --ink:#111114; --ink-2:#1b1b20; --paper:#EEE7D8; --dim:rgba(238,231,216,0.68); --hair:rgba(238,231,216,0.16); --copper:#BD5A33; --copper-l:#D8784F; --wa:#1fa855; }
+  :root { --ink:#FFFFFF; --ink-2:#1b1b20; --paper:#1C1A16; --dim:rgba(28,26,22,0.68); --hair:rgba(28,26,22,0.16); --copper:#8C6D1F; --copper-l:#7A5E17; --wa:#1fa855; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   body { background: var(--ink); color: var(--paper); font-family: "IBM Plex Sans Arabic", Tahoma, Arial, sans-serif; line-height: 1.75; font-size: 17px; }
   a { color: inherit; }
   .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
   .ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
-  header { position: sticky; top: 0; z-index: 20; background: rgba(17,17,20,0.9); backdrop-filter: blur(10px); border-bottom: 1px solid var(--hair); }
+  header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.9); backdrop-filter: blur(10px); border-bottom: 1px solid var(--hair); }
   header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px; }
   .brand { font-weight: 700; font-size: 18px; text-decoration: none; }
   nav { display: flex; gap: 22px; font-size: 15px; }
@@ -73,15 +73,11 @@ gtag('config', 'G-KVC10TQP39');
   .btn.wa { background: var(--wa); color: #fff; }
   .btn.wa:hover, .btn.wa:focus-visible { background: #178a45; }
   .btn.copper { background: var(--copper); color: #fff; }
-  .btn.copper:hover, .btn.copper:focus-visible { background: var(--copper-l); }
+  .btn.copper:hover, .btn.copper:focus-visible { background: #6E561A; }
   .btn.ghost { border-color: var(--hair); color: var(--paper); }
   .btn.ghost:hover, .btn.ghost:focus-visible { border-color: var(--copper-l); }
   .btn:focus-visible, .lang:focus-visible, nav a:focus-visible { outline: 2px solid var(--paper); outline-offset: 3px; }
   .hero { position: relative; overflow: hidden; padding: 72px 0 84px; border-bottom: 1px solid var(--hair); }
-  .hero::before { content: ""; position: absolute; inset: 0; background: url("../media/character.webp") 74% 28% / cover no-repeat; opacity: 0.9;
-    transform: scaleX(-1); /* mirror the figure to the left side, since the text reads right-to-left */
-    -webkit-mask-image: linear-gradient(to right, transparent 30%, #000 62%), linear-gradient(to bottom, #000 60%, transparent 100%); -webkit-mask-composite: source-in;
-    mask-image: linear-gradient(to right, transparent 30%, #000 62%), linear-gradient(to bottom, #000 60%, transparent 100%); mask-composite: intersect; }
   .hero .wrap { position: relative; }
   .hero-copy { max-width: 600px; }
   .kicker { color: var(--copper-l); font-size: 14px; font-weight: 600; margin-bottom: 14px; }
@@ -103,13 +99,13 @@ gtag('config', 'G-KVC10TQP39');
   .grid { display: grid; gap: 16px; }
   .g3 { grid-template-columns: repeat(3, 1fr); }
   .g2 { grid-template-columns: repeat(2, 1fr); }
-  .card { border: 1px solid var(--hair); border-radius: 12px; padding: 24px; background: rgba(238,231,216,0.02); }
+  .card { border: 1px solid var(--hair); border-radius: 12px; padding: 24px; background: rgba(28,26,22,0.02); }
   .card h3 { font-size: 20px; margin-bottom: 6px; }
   .card p { color: var(--dim); font-size: 16px; }
-  .num { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: rgba(189,90,51,0.18); color: var(--copper-l); font-weight: 700; margin-bottom: 12px; }
+  .num { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: rgba(201,162,39,0.18); color: var(--copper-l); font-weight: 700; margin-bottom: 12px; }
   .price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: stretch; }
   .price { position: relative; display: flex; flex-direction: column; gap: 12px; border: 1px solid var(--hair); border-radius: 12px; padding: 30px 24px 24px; }
-  .price.featured { border-color: var(--copper-l); background: rgba(189,90,51,0.08); }
+  .price.featured { border-color: var(--copper-l); background: rgba(201,162,39,0.08); }
   .tag { position: absolute; top: -12px; inset-inline-start: 22px; background: var(--copper-l); color: var(--ink); font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 4px; }
   .price h3 { font-size: 22px; }
   .amount { font-size: 15px; color: var(--dim); }
