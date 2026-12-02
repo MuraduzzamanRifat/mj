@@ -4083,3 +4083,33 @@ body.has-custom-cursor { cursor: auto; }
 @keyframes mjTurn { from { transform: rotateX(8deg) rotateY(0deg); } to { transform: rotateX(8deg) rotateY(360deg); } }
 @keyframes mjShadow { 25%, 75% { transform: scaleX(0.35); } 0%, 50%, 100% { transform: scaleX(1); } }
 @media (prefers-reduced-motion: reduce) { .mj-spin { animation: none; transform: rotateX(8deg) rotateY(-22deg); } .mj-shadow { animation: none; } }
+
+/* ═══════════════════════════════════════════════════════════════
+   INNER PAGES — same look as the homepage (home.css): Mona Sans, narrow heavy headings, gold glow
+   ═══════════════════════════════════════════════════════════════ */
+:root {
+  --f-display: "Mona Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --f-italic:  "Mona Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --f-mono:    "Mona Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+body { font-family: var(--f-display); }
+.sub-title, .act-h, .close-h, .price-h, .sub-body h2, .cap-tile h3, .rec-card h3, .price-card h3, .svc-card h3,
+.cta-btn, .nav-cta, .sf-col h5 {
+  font-family: var(--f-display); font-stretch: 75%; font-weight: 900; text-transform: uppercase; letter-spacing: 0; font-style: normal;
+}
+.sub-body h3 { font-family: var(--f-display); font-weight: 700; font-style: normal; }
+.sub-title { font-size: clamp(40px, 6.4vw, 96px); line-height: 1.04; text-shadow: 0 0 50px rgba(247,231,166,0.9); }
+.sub-sub, .sub-body p, .sub-body li { font-family: var(--f-display); font-style: normal; }
+.sub-sub { font-size: clamp(18px, 1.8vw, 24px); font-weight: 500; color: rgba(28,26,22,0.72); }
+/* soft gold glow behind every page title, like the homepage hero */
+.sub-hero { position: relative; isolation: isolate; }
+.sub-hero::before { content: ""; position: absolute; inset: -40px 0 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(50% 70% at 30% 40%, rgba(247,231,166,0.6), transparent 70%),
+              radial-gradient(30% 50% at 95% 10%, rgba(201,162,39,0.14), transparent 70%); }
+/* headline accents: gold gradient text, no italics */
+.sub-title em, .act-h em, .close-h em { font-style: normal; background: linear-gradient(120deg, #8C6D1F, #C9A227 40%, #E9CF72 60%, #8C6D1F); -webkit-background-clip: text; background-clip: text; color: transparent; }
+/* buttons: same pills as the homepage */
+.cta-btn, .nav-cta { font-size: 16px; padding: 14px 28px; }
+.nav-sig { font-family: var(--f-display); font-stretch: 75%; font-weight: 900; text-transform: uppercase; }
+/* small caps labels were monospace; keep them small and spaced */
+.mono-11, .sub-meta, .sec-meta, .cap-label, .cap-live { font-family: var(--f-display); font-weight: 600; }

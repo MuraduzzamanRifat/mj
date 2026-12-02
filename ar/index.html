@@ -137,6 +137,31 @@ gtag('config', 'G-KVC10TQP39');
     .wa-float { padding: 14px; left: 14px; bottom: 14px; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  /* ARABIC-GOLD: same look as the English homepage — gold glow, heavy centred title, turning MJ coin, gradient-border cards, pill buttons */
+  .hero { text-align: center; border-bottom: 0; isolation: isolate;
+    background: radial-gradient(50% 60% at 50% 35%, rgba(247,231,166,0.7), transparent 70%), radial-gradient(35% 40% at 5% 95%, rgba(201,162,39,0.18), transparent 70%), #fff; }
+  .hero-copy { max-width: 820px; margin-inline: auto; }
+  .hero h1 { font-size: clamp(44px, 8vw, 104px); font-weight: 700; line-height: 1.15; text-shadow: 0 0 50px rgba(247,231,166,0.9); }
+  .hero .cta, .proof { justify-content: center; }
+  .sub { color: #8C6D1F; }
+  .card, .price { border: 2px solid transparent !important; border-radius: 18px;
+    background: radial-gradient(90% 55% at 50% 118%, rgba(247,231,166,0.8), transparent 70%) padding-box, linear-gradient(#fff, #fff) padding-box,
+                radial-gradient(circle at 0% 0%, #F7E7A6, #C9A227 45%, #7A5E17) border-box !important;
+    box-shadow: 0 30px 60px -32px rgba(140,109,31,0.6); }
+  .btn { border-radius: 999px; }
+  .btn.copper { background: linear-gradient(90deg, #C9A227, #F7E7A6 50%, #C9A227); color: #1C1A16; box-shadow: 0 10px 24px -10px rgba(140,109,31,0.8); }
+  .btn.copper:hover, .btn.copper:focus-visible { background: linear-gradient(90deg, #B89220, #F1DC8C 50%, #B89220); }
+  .btn.ghost { border: 2px solid transparent; background: linear-gradient(#fff, #fff) padding-box, linear-gradient(90deg, #C9A227, #F7E7A6, #8C6D1F) border-box; }
+  .stats { border-bottom: 0; }
+  .mj-coin { width: clamp(180px, 26vw, 300px); aspect-ratio: 1; margin: 40px auto 0; perspective: 1200px; }
+  .mj-coin .spin { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; animation: mjTurn 9s linear infinite; }
+  .mj-coin svg { position: absolute; inset: 0; width: 100%; height: 100%; --face: #7A5E17; transform: translateZ(calc((var(--i) - 6.5) * 1.6px)); }
+  .mj-coin svg:nth-child(even) { --face: #8C6D1F; }
+  .mj-coin svg:first-child { --face: url(#mjGold); transform: translateZ(-11px) rotateY(180deg); }
+  .mj-coin svg:last-child { --face: url(#mjGold); transform: translateZ(11px); }
+  @keyframes mjTurn { from { transform: rotateX(8deg) rotateY(0deg); } to { transform: rotateX(8deg) rotateY(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .mj-coin .spin { animation: none; transform: rotateX(8deg) rotateY(-22deg); } }
 </style>
 </head>
 <body>
@@ -169,6 +194,14 @@ gtag('config', 'G-KVC10TQP39');
           <a class="btn ghost" href="#pricing">شاهد الأسعار</a>
         </div>
         <p class="proof"><b>★★★★★</b> تقييم 5.0 على Upwork · المرتبة الأولى في Google في الولايات المتحدة لكلمة بحث تجارية</p>
+      
+      <div class="mj-coin" aria-hidden="true">
+        <svg width="0" height="0" style="position:absolute"><defs>
+          <linearGradient id="mjGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8C6D1F"/><stop offset=".35" stop-color="#C9A227"/><stop offset=".55" stop-color="#F7E7A6"/><stop offset=".75" stop-color="#C9A227"/><stop offset="1" stop-color="#7A5E17"/></linearGradient>
+          <symbol id="mjMark" viewBox="0 0 240 240"><circle cx="120" cy="120" r="104" fill="none" stroke-width="22" style="stroke:var(--face)"/><text x="120" y="124" text-anchor="middle" dominant-baseline="central" font-family="Arial Narrow, Impact, sans-serif" font-weight="900" font-size="104" style="fill:var(--face)">MJ</text></symbol>
+        </defs></svg>
+        <div class="spin"><svg style="--i:0" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg style="--i:1" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg style="--i:2" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg style="--i:3" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg style="--i:4" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg style="--i:5" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg style="--i:6" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg style="--i:7" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg style="--i:8" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg style="--i:9" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg style="--i:10" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg style="--i:11" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg style="--i:12" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg style="--i:13" viewBox="0 0 240 240"><use href="#mjMark"/></svg></div>
+      </div>
       </div>
     </div>
   </div>
