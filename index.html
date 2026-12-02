@@ -56,11 +56,11 @@ window.addEventListener('load', function () {
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:opsz,wght@6..96,400;6..96,600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:opsz,wght@6..96,400;6..96,600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:opsz,wght@6..96,400;6..96,600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..900&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..900&display=swap" rel="stylesheet"></noscript>
 
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="home.css">
 
 <!-- Person schema for rich search results -->
 <script type="application/ld+json">
@@ -236,809 +236,193 @@ window.addEventListener('load', function () {
 }
 </script>
 </head>
-<body data-loaded="false">
+<body>
 
-<a href="#about" class="skip-link">Skip to main content</a>
-
-
-<!-- thin top scroll-progress rail -->
-<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-
-<!-- ══════════ CUSTOM CURSOR ══════════ -->
-<div class="cursor-dot"   id="cursorDot"></div>
-<div class="cursor-ring"  id="cursorRing"></div>
-
-<!-- ══════════ GRAIN OVERLAY ══════════ -->
-<div class="grain-overlay"></div>
-
-<!-- ══════════ NAV ══════════ -->
-<nav class="nav" id="nav">
-  <div class="nav-inner">
-    <a href="#top" class="nav-sig">
-      <svg viewBox="0 0 40 40" width="22" height="22" class="nav-mark">
-        <circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-width="1"/>
-        <circle cx="20" cy="20" r="2.5" fill="#8C6D1F"/>
-        <line x1="6"  y1="20" x2="16" y2="20" stroke="currentColor" stroke-width="1"/>
-        <line x1="24" y1="20" x2="34" y2="20" stroke="currentColor" stroke-width="1"/>
-        <line x1="20" y1="6"  x2="20" y2="16" stroke="currentColor" stroke-width="1"/>
-        <line x1="20" y1="24" x2="20" y2="34" stroke="currentColor" stroke-width="1"/>
-      </svg>
-      <span>Muraduzzaman</span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="about/"    data-n="01">About</a></li>
-      <li><a href="work/"     data-n="02">Work</a></li>
-      <li><a href="services/" data-n="03">Services</a></li>
-      <li><a href="praise/"   data-n="04">Praise</a></li><li><a href="/journal/" data-n="05">Journal</a></li>
-      <li><a href="contact/"  data-n="06">Contact</a></li>
-    </ul>
-    <div class="nav-right">
-      <a href="ar/" class="nav-lang" lang="ar" hreflang="ar" onclick="document.cookie='lang=ar;path=/;max-age=31536000;samesite=lax'">العربية</a>
-      <a href="muraduzzaman-cv-portfolio.pdf" class="nav-pdf" download="muraduzzaman-cv-portfolio.pdf" aria-label="Download CV as PDF">
-        <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M12 4v12m0 0l-5-5m5 5l5-5M4 20h16" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round"/></svg>
-        <span>CV</span>
-      </a>
-      <a href="contact/" class="nav-cta" aria-label="Contact">
-        <span>Contact</span>
-        <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" fill="none" stroke-width="1.5"/></svg>
-      </a>
-    </div>
-    <button class="nav-burger" id="navBurger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMobile">
-      <span></span><span></span><span></span>
-    </button>
+<header class="top">
+  <a href="/" class="logo narrow" aria-label="Muraduzzaman, home">MJ</a>
+  <div class="top-right">
+    <a href="ar/" class="lang" lang="ar" hreflang="ar" onclick="document.cookie='lang=ar;path=/;max-age=31536000;samesite=lax'">العربية</a>
+    <a href="#start" class="pill narrow">Hire me</a>
   </div>
-</nav>
+</header>
 
-<!-- mobile menu overlay (only visible below 900px) -->
-<div class="nav-mobile" id="navMobile" aria-hidden="true">
-  <ul class="nav-mobile-links">
-    <li><a href="about/"    data-n="01">About</a></li>
-    <li><a href="work/"     data-n="02">Work</a></li>
-    <li><a href="services/" data-n="03">Services</a></li>
-    <li><a href="praise/"   data-n="04">Praise</a></li><li><a href="/journal/" data-n="05">Journal</a></li>
-    <li><a href="contact/"  data-n="06">Contact</a></li>
-  </ul>
-  <div class="nav-mobile-foot">
-    <a href="muraduzzaman-cv-portfolio.pdf" download="muraduzzaman-cv-portfolio.pdf">Download CV (PDF)</a>
-    <a href="contact/">Start a project</a>
-  </div>
-</div>
-
-<!-- ══════════════════════════════════════════════════════════════
-     ACT I — DARK  (WebGL-driven hero + positioning)
-     ══════════════════════════════════════════════════════════════ -->
-<main id="top">
-
-<section class="hero" id="hero">
-  <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
-
-  <div class="hero-top-bar">
-    <div class="tb-left">
-      <span class="mono-11 status">
-        <span class="status-dot"></span>
-        <span>Available for select work</span>
-      </span>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1 class="narrow">Muraduzzaman.<span class="sr"> SEO, AEO and GEO specialist in Dhaka</span></h1>
+      <p class="hero-description"><b>SEO / AEO / GEO specialist.</b> I rank you on Google, win the AI answer box, and get you cited in AI search.</p>
+      <p class="scroll-hint">Scroll ↓</p>
     </div>
-    <div class="tb-right">
-      <span class="mono-11 dim">Dhaka, Bangladesh &nbsp;·&nbsp; available worldwide</span>
-    </div>
-  </div>
+  </section>
 
-  <div class="hero-content">
-    <div class="hero-kicker">
-      <span class="dot"></span>
-      <span>SEO / AEO / GEO Specialist &nbsp;·&nbsp; Dhaka &nbsp;·&nbsp; working globally</span>
-    </div>
-
-    <h1 class="hero-title">
-      <span class="title-line outline"><span class="tw-line" data-delay="500">Hi, I'm</span></span>
-      <span class="title-line big"><span class="tw-line" data-delay="950">Muraduzzaman.</span></span>
-      <span class="title-line sub"><em class="tw-line" data-delay="1600">An SEO / AEO / GEO specialist — I rank you on Google, win the AI answer box, and get you cited in AI search.</em></span>
-    </h1>
-
-    <p class="hero-lede">
-      More than five years of ranking sites on Google, now with AEO and GEO added to win AI answer boxes and citations in generative engines. I handle the full loop: technical audit, content architecture, structured data, and AI-search visibility.
-    </p>
-
-    <div class="hero-cta">
-      <a href="#home-form" class="cta-btn primary">
-        <span class="cta-label">Start a project</span>
-        <span class="cta-arrow">→</span>
-      </a>
-      <a href="work/" class="cta-btn">
-        <span class="cta-label">See my work</span>
-        <span class="cta-arrow">↓</span>
-      </a>
-    </div>
-
-    <p class="hero-proof">
-      <span class="hp-stars" aria-hidden="true">★★★★★</span>
-      <span class="hp-rating"><strong>5.0</strong> on Upwork · retained by US client since 2023</span>
-      <span class="hp-sep">·</span>
-      <a href="#praise" class="hp-quote">&ldquo;stands out as an exceptional provider&rdquo; &mdash; client with 250+ Upwork hires</a>
-    </p>
-  </div>
-
-  <!-- MJ emblem: a gold coin that turns in 3D (stacked layers give it thickness) -->
-  <div class="mj-emblem" aria-hidden="true">
-    <svg width="0" height="0" style="position:absolute">
-      <defs>
-        <linearGradient id="mjGold" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#8C6D1F"/><stop offset=".35" stop-color="#C9A227"/><stop offset=".55" stop-color="#F7E7A6"/><stop offset=".75" stop-color="#C9A227"/><stop offset="1" stop-color="#7A5E17"/>
-        </linearGradient>
-        <symbol id="mjMark" viewBox="0 0 240 240">
-          <circle cx="120" cy="120" r="104" fill="none" stroke-width="22" style="stroke:var(--face)"/>
-          <text x="120" y="122" text-anchor="middle" dominant-baseline="central" font-family="Anton, Impact, sans-serif" font-size="104" letter-spacing="2" style="fill:var(--face)">MJ</text>
-        </symbol>
-      </defs>
-    </svg>
-    <div class="mj-spin"><svg class="mj-layer" style="--i:0" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:1" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:2" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:3" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:4" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:5" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:6" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:7" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:8" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:9" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:10" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:11" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:12" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:13" viewBox="0 0 240 240"><use href="#mjMark"/></svg></div>
-    <div class="mj-shadow"></div>
-  </div>
-
-  <!-- credibility strip — four numbers that count up on load -->
-  <div class="hero-metrics" id="heroMetrics">
-    <div class="metric">
-      <span class="metric-num" data-count="5" data-pad="1" data-suffix="+">0</span>
-      <span class="metric-unit">years in SEO</span>
-      <span class="metric-sub">technical, on-page, off-page</span>
-    </div>
-    <div class="metric">
-      <span class="metric-num" data-count="100" data-pad="03" data-suffix="+">000</span>
-      <span class="metric-unit">keywords ranked</span>
-      <span class="metric-sub">USA · UK · AU · DE +more</span>
-    </div>
-    <div class="metric">
-      <span class="metric-num">AI</span>
-      <span class="metric-unit">search expertise</span>
-      <span class="metric-sub">SEO · AEO · GEO</span>
-    </div>
-    <div class="metric">
-      <span class="metric-num">01</span>
-      <span class="metric-unit">operator</span>
-      <span class="metric-sub">end-to-end delivery</span>
-    </div>
-  </div>
-
-  <!-- Inline guarantee for the count-up. The module version in app.js relies
-       on Three.js loading + boot() resolving + IntersectionObserver firing —
-       any of those can race or fail. This is the safety net. -->
-  <script>
-  (function () {
-    var els = document.querySelectorAll('#heroMetrics .metric-num[data-count]');
-    if (!els.length) return;
-    function tick(el) {
-      if (el.dataset.counted === '1') return;
-      el.dataset.counted = '1';
-      var target = parseInt(el.dataset.count, 10);
-      var pad    = parseInt(el.dataset.pad || '2', 10);
-      var suffix = el.dataset.suffix || '';
-      var dur    = 1400;
-      var start  = performance.now();
-      (function step(now) {
-        var t = Math.min(1, (now - start) / dur);
-        var e = 1 - Math.pow(1 - t, 3);
-        var v = Math.round(target * e);
-        el.textContent = String(v).padStart(pad, '0') + (t >= 1 ? suffix : '');
-        if (t < 1) requestAnimationFrame(step);
-      })(performance.now());
-    }
-    // Begin counting just before the .hero-metrics fadeIn (CSS: 0.9s 2.8s)
-    // kicks in, so the user sees the digits ticking up as the strip resolves.
-    setTimeout(function () {
-      els.forEach(function (el, i) { setTimeout(function () { tick(el); }, i * 140); });
-    }, 2400);
-  })();
-  </script>
-
-</section>
-
-
-<section class="positioning" id="about">
-  <div class="wrap">
-    <div class="sec-meta">
-      <span><span class="num">01</span> &nbsp; About</span>
-      <span class="dim">The short version</span>
-    </div>
-    <div class="pos-grid">
-      <div class="pos-lead reveal">
-        <figure class="pos-portrait">
-          <picture>
-            <source srcset="media/portrait-stylized.webp" type="image/webp">
-            <img src="media/portrait-stylized.png" alt="Muraduzzaman — SEO / AEO / GEO Specialist, Dhaka" loading="lazy" width="900" height="1608">
-          </picture>
-          <figcaption>
-            <span class="pp-name">Muraduzzaman</span>
-            <span class="pp-role">SEO / AEO / GEO Specialist &middot; Dhaka</span>
-          </figcaption>
-        </figure>
-        <p>Search, answers,</p>
-        <p><em>and AI citations.</em></p>
+  <!-- the MJ coin turns as the page scrolls; the cards show what the work looks like -->
+  <section class="stage" aria-label="What I do, at a glance">
+    <div class="stage-sticky">
+      <div class="coin" aria-hidden="true">
+        <svg width="0" height="0" style="position:absolute">
+          <defs>
+            <linearGradient id="mjGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#8C6D1F"/><stop offset=".35" stop-color="#C9A227"/><stop offset=".55" stop-color="#F7E7A6"/><stop offset=".75" stop-color="#C9A227"/><stop offset="1" stop-color="#7A5E17"/>
+            </linearGradient>
+            <symbol id="mjMark" viewBox="0 0 240 240">
+              <circle cx="120" cy="120" r="104" fill="none" stroke-width="22" style="stroke:var(--face)"/>
+              <text x="120" y="124" text-anchor="middle" dominant-baseline="central" font-family="Mona Sans, Arial Narrow, sans-serif" font-stretch="75%" font-weight="900" font-size="112" style="fill:var(--face)">MJ</text>
+            </symbol>
+          </defs>
+        </svg>
+        <div class="coin-spin"><svg class="coin-layer" style="--i:0" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="coin-layer" style="--i:1" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="coin-layer" style="--i:2" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="coin-layer" style="--i:3" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="coin-layer" style="--i:4" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="coin-layer" style="--i:5" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="coin-layer" style="--i:6" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="coin-layer" style="--i:7" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="coin-layer" style="--i:8" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="coin-layer" style="--i:9" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="coin-layer" style="--i:10" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="coin-layer" style="--i:11" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="coin-layer" style="--i:12" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="coin-layer" style="--i:13" viewBox="0 0 240 240"><use href="#mjMark"/></svg></div>
+        <div class="coin-shadow"></div>
       </div>
-      <div class="pos-body">
-        <p class="reveal">
-          I'm Muraduzzaman, a Senior SEO Specialist at JK Lifestyle Ltd with 5+ years of experience in technical, on-page, and off-page SEO. My work covers semantic SEO, topical authority, E-E-A-T, and structured data, across both global and local search, Google Business Profile, and e-commerce through Google Merchant Center.
-        </p>
-        <p class="reveal">
-          Today I focus on AI-powered search. SEO ranks the page, AEO wins the answer box, and GEO earns citations in AI-generated answers. I apply all three as one strategy.
-        </p>
-        <p class="reveal">
-          One specialist runs the whole engagement, so the audit, the content plan, the on-page work, and the reporting stay connected, with no handoffs between vendors.
-        </p>
-        <div class="pos-tag reveal">
-          <span>SEO</span><span class="sep">·</span>
-          <span>AEO</span><span class="sep">·</span>
-          <span>GEO</span><span class="sep">·</span>
-          <span>LOCAL SEO</span><span class="sep">·</span>
-          <span>E-COMMERCE</span><span class="sep">·</span>
-          <span>AI SEARCH</span>
+
+      <div class="float f1" data-speed="-60">
+        <span class="rank">#1</span>
+        <span class="serp-url">yourbusiness.com › services</span>
+        <div class="serp-title">Your service, in your city</div>
+        <small>Page one on Google for the searches your customers make.</small>
+      </div>
+      <div class="float f2" data-speed="50">
+        <h4>AI answer</h4>
+        <small>“The best option nearby is Your Business, known for…”</small>
+        <span class="ai-cite">Source: yourbusiness.com</span>
+      </div>
+      <div class="float f3" data-speed="-40">
+        <h4>Core Web Vitals</h4>
+        <div class="vitals"><div><span>LCP</span><b>Good</b></div><div><span>INP</span><b>Good</b></div><div><span>CLS</span><b>Good</b></div></div>
+      </div>
+      <div class="float f4" data-speed="70">
+        <h4>Structured data</h4>
+        <ul class="ticks"><li>Organization</li><li>LocalBusiness</li><li>FAQPage</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="services">
+    <div class="wrap">
+      <div class="headline">
+        <p class="subtitle">Just tell me where you want to be found.</p>
+        <h2 class="narrow">MJ will get you there.</h2>
+      </div>
+      <div class="grid">
+        <article class="block"><div class="block-inner">
+          <h3 class="narrow"><a href="services/technical-seo-audit/">Technical SEO audit.</a></h3>
+          <p>Crawlability, indexation, site architecture, Core Web Vitals, and structured data, checked and prioritized into a fix list you can act on.</p>
+          <div class="chips"><span class="chip on">Crawl</span><span class="chip">Index</span><span class="chip">Speed</span><span class="chip">Schema</span></div>
+        </div></article>
+        <article class="block"><div class="block-inner">
+          <h3 class="narrow"><a href="services/seo-reboot/">SEO reboot.</a></h3>
+          <p>Technical audit → content architecture → internal linking → ranked. More than five years in the machinery of Google search, now with AEO and GEO built in.</p>
+          <div class="chips"><span class="chip">Audit</span><span class="chip">Content</span><span class="chip">Links</span><span class="chip on">Ranked</span></div>
+        </div></article>
+        <article class="block"><div class="block-inner">
+          <h3 class="narrow"><a href="services/aeo-geo/">AEO &amp; GEO.</a></h3>
+          <p>Content and structured data shaped for featured snippets, AI answer boxes, and citations in generative AI engines, so you show up where answers are given, not only where links are listed.</p>
+          <div class="chips"><span class="chip on">Google AI Overviews</span><span class="chip">ChatGPT</span><span class="chip">Perplexity</span></div>
+        </div></article>
+        <article class="block"><div class="block-inner">
+          <h3 class="narrow"><a href="services/local-ecommerce-seo/">Local &amp; e-commerce SEO.</a></h3>
+          <p>Google Business Profile, citation building, and local landing pages for nearby customers. Google Merchant Center and product feeds for online stores.</p>
+          <div class="chips"><span class="chip">Google Maps</span><span class="chip on">Merchant Center</span><span class="chip">Shopify</span></div>
+        </div></article>
+        <article class="block wide"><div class="block-inner">
+          <div>
+            <h3 class="narrow">One specialist. The full loop.</h3>
+            <p style="margin-top:14px">Every engagement is scoped and delivered by me. No handoffs, no hidden subcontractors, no agency markup.</p>
+            <div class="chips"><a class="pill solid narrow" href="services/#pricing">See packages and pricing</a></div>
+          </div>
+          <blockquote>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            “As someone who has spent over $120,000 on Upwork and hired over 250 providers, I can confidently say that Muraduz stands out as an exceptional provider.”
+            <footer>Upwork client · 5.0 rating · <a href="praise/">More reviews</a></footer>
+          </blockquote>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="headline">
+        <p class="subtitle">Before you ask.</p>
+        <h2 class="narrow">Common questions.</h2>
+      </div>
+      <div class="faq-grid">
+        <div class="block"><div class="block-inner"><h3>What is an SEO / AEO / GEO specialist?</h3><p>Someone who ranks pages on Google (SEO), wins placement in AI answer boxes (AEO), and earns citations in generative AI engines (GEO). I apply all three as one strategy, owning the full loop: audit, plan, execute, measure.</p></div></div>
+        <div class="block"><div class="block-inner"><h3>Who is Muraduzzaman?</h3><p>Senior SEO Specialist at JK Lifestyle Ltd, based in Dhaka, Bangladesh. 5+ years of experience in technical, on-page, and off-page SEO, now applying AEO and GEO for visibility in AI search. 5.0 Upwork rating, with a US client retaining me full-time since 2023.</p></div></div>
+        <div class="block"><div class="block-inner"><h3>What services do you offer?</h3><p>SEO, AEO, and GEO. The most common engagements are technical SEO audits and rebuilds, content architecture and internal linking, structured data, local SEO with Google Business Profile, e-commerce SEO through Google Merchant Center, WordPress and Shopify optimization, and AEO and GEO work for visibility in AI answer boxes and generative AI search.</p></div></div>
+        <div class="block"><div class="block-inner"><h3>Where are you based?</h3><p>Dhaka, Bangladesh, working remotely with clients in the US, UK, Germany, France, Turkey, and Sweden (organic reach verified in GA4). Time zone: Asia/Dhaka (GMT+6). I am comfortable overlapping with US and EU working hours.</p></div></div>
+        <div class="block"><div class="block-inner"><h3>What is the difference between SEO, AEO, and GEO?</h3><p>SEO ranks your pages in Google's search results. AEO (answer engine optimization) wins placement in direct answers such as featured snippets and AI answer boxes. GEO (generative engine optimization) earns citations in AI-generated answers. They build on each other: sound technical SEO and clear, structured content are the base for AEO and GEO.</p></div></div>
+        <div class="block"><div class="block-inner"><h3>Are you available for hire?</h3><p>Yes, for select freelance and contract engagements. The best fit is startups under ~$5M ARR, mid-market growth teams, and agencies subcontracting specialist work. <a href="contact/">Start here</a>.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="start" id="start">
+    <div class="wrap">
+      <div class="headline">
+        <p class="subtitle">Ready to be found on Google and in AI search?</p>
+        <h2 class="narrow">Start a project.</h2>
+      </div>
+      <form action="https://formsubmit.co/mjrifat54@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New inquiry from mjrifat.com (homepage)">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://mjrifat.com/contact/?sent=1">
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="sr" for="hf-message">What do you need help with?</label>
+        <div class="field"><textarea id="hf-message" name="message" rows="3" required minlength="10" maxlength="2000" placeholder="What do you need help with?"></textarea></div>
+        <label class="sr" for="hf-email">Your email</label>
+        <div class="field pill-form">
+          <input id="hf-email" name="email" type="email" required autocomplete="email" maxlength="120" placeholder="Your email">
+          <button type="submit" class="narrow">Send</button>
         </div>
-      </div>
+      </form>
+      <p class="alt">Prefer chat? <a href="https://wa.me/8801310429518" target="_blank" rel="noopener">Message me on WhatsApp</a> or email <a href="mailto:mjrifat54@gmail.com">mjrifat54@gmail.com</a>.</p>
     </div>
-  </div>
-</section>
-
+  </section>
 </main>
 
-<!-- ══════════════════════════════════════════════════════════════
-     ACT II — LIGHT  (archival register of observable work)
-     ══════════════════════════════════════════════════════════════ -->
-<div class="act-divider">
+<footer class="foot">
   <div class="wrap">
-    <div class="divider-line"></div>
-    <div class="divider-mark">
-      <svg viewBox="0 0 24 24" width="14" height="14">
-        <circle cx="12" cy="12" r="4" fill="#8C6D1F"/>
-      </svg>
+    <div class="foot-row">
+      <div class="foot-id">
+        <span class="logo narrow" aria-hidden="true">MJ</span>
+        <p>Muraduzzaman (MJ Rifat) is an SEO / AEO / GEO specialist in Dhaka, Bangladesh, working with clients worldwide.</p>
+      </div>
+      <nav class="foot-links" aria-label="Site">
+        <a href="about/">About</a><a href="work/">Work</a><a href="services/">Services</a><a href="praise/">Praise</a><a href="journal/">Journal</a><a href="contact/">Contact</a>
+        <a href="https://www.upwork.com/freelancers/~018280ef5078222f43" target="_blank" rel="noopener">Upwork</a>
+        <a href="https://www.linkedin.com/in/md-muraduzzaman-4a581410a/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="muraduzzaman-cv-portfolio.pdf" download>CV</a>
+      </nav>
     </div>
-    <div class="divider-line"></div>
-  </div>
-</div>
-
-<div class="act-two">
-
-<!-- ─────────────── STACK ─────────────── -->
-<section id="capabilities" class="capabilities-sec">
-  <div class="wrap">
-    <div class="sec-meta">
-      <span><span class="num">04</span> &nbsp; Services</span>
-      <span class="dim">What you can hire me for</span>
-    </div>
-    <h2 class="act-h reveal">Search visibility. <em>Start to finish.</em></h2>
-    <p class="cap-intro reveal">Every engagement is scoped and delivered by one specialist. No handoffs, no hidden subcontractors, no agency markup.</p>
-
-    <div class="cap-grid">
-
-      <article class="cap-tile reveal">
-        <div class="cap-head">
-          <div class="cap-icon">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="3" y="4" width="18" height="16" rx="1.5"/>
-              <line x1="3" y1="9" x2="21" y2="9"/>
-              <circle cx="6" cy="6.5" r="0.5" fill="currentColor"/>
-            </svg>
-          </div>
-          <span class="cap-live"><span class="cap-dot"></span>Available</span>
-        </div>
-        <h3><a href="services/technical-seo-audit/">Technical SEO audit <span aria-hidden="true">→</span></a></h3>
-        <p>Crawlability, indexation, site architecture, Core Web Vitals, and structured data, checked and prioritized into a fix list you can act on.</p>
-        <footer>
-          <span class="cap-label">Scope</span>
-          <span class="cap-value">Per brief</span>
-        </footer>
-      </article>
-
-      <article class="cap-tile reveal">
-        <div class="cap-head">
-          <div class="cap-icon">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="10" cy="10" r="6"/>
-              <line x1="14.5" y1="14.5" x2="20" y2="20"/>
-              <polyline points="7 11 9 9 11 11 13 7"/>
-            </svg>
-          </div>
-          <span class="cap-live"><span class="cap-dot"></span>Available</span>
-        </div>
-        <h3><a href="services/seo-reboot/">SEO reboot <span aria-hidden="true">→</span></a></h3>
-        <p>Technical audit → content architecture → internal linking → ranked. More than five years in the machinery of Google search, now with AEO and GEO built in.</p>
-        <footer>
-          <span class="cap-label">Scope</span>
-          <span class="cap-value">Per brief</span>
-        </footer>
-      </article>
-
-      <article class="cap-tile reveal">
-        <div class="cap-head">
-          <div class="cap-icon">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <ellipse cx="12" cy="5" rx="8" ry="2.5"/>
-              <path d="M4 5v6c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V5"/>
-              <path d="M4 11v6c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-6"/>
-            </svg>
-          </div>
-          <span class="cap-live"><span class="cap-dot"></span>Available</span>
-        </div>
-        <h3><a href="services/aeo-geo/">AEO &amp; GEO <span aria-hidden="true">→</span></a></h3>
-        <p>Content and structured data shaped for featured snippets, AI answer boxes, and citations in generative AI engines, so you show up where answers are given, not only where links are listed.</p>
-        <footer>
-          <span class="cap-label">Scope</span>
-          <span class="cap-value">Per brief</span>
-        </footer>
-      </article>
-
-      <article class="cap-tile reveal">
-        <div class="cap-head">
-          <div class="cap-icon">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="6" cy="6"  r="2"/>
-              <circle cx="18" cy="6" r="2"/>
-              <circle cx="6" cy="18" r="2"/>
-              <circle cx="18" cy="18" r="2"/>
-              <circle cx="12" cy="12" r="2.5"/>
-              <line x1="8"  y1="6"  x2="9.7"  y2="10.3"/>
-              <line x1="16" y1="6"  x2="14.3" y2="10.3"/>
-              <line x1="8"  y1="18" x2="9.7"  y2="13.7"/>
-              <line x1="16" y1="18" x2="14.3" y2="13.7"/>
-            </svg>
-          </div>
-          <span class="cap-live"><span class="cap-dot"></span>Available</span>
-        </div>
-        <h3><a href="services/local-ecommerce-seo/">Local &amp; e-commerce SEO <span aria-hidden="true">→</span></a></h3>
-        <p>Google Business Profile, citation building, and local landing pages for nearby customers. Google Merchant Center and product feeds for online stores.</p>
-        <footer>
-          <span class="cap-label">Scope</span>
-          <span class="cap-value">Per brief</span>
-        </footer>
-      </article>
-
-    </div>
-    <p class="cap-pricing reveal"><a href="services/#pricing" class="cta-btn"><span class="cta-label">See packages and pricing</span><span class="cta-arrow">→</span></a></p>
-  </div>
-</section>
-
-<!-- ─────────────── EXPERIENCE ─────────────── -->
-<section id="experience" class="exp-sec">
-  <div class="wrap">
-    <div class="sec-meta">
-      <span><span class="num">05</span> &nbsp; Experience</span>
-      <span class="dim">Five-plus years, and counting</span>
-    </div>
-    <h2 class="act-h reveal">Five-plus years, <em>three roles and an independent practice.</em></h2>
-
-    <ol class="exp-list">
-      <li class="exp reveal">
-        <span class="exp-num">01</span>
-        <div class="exp-date">Jun 2025 — Present</div>
-        <div class="exp-body">
-          <h3>Senior SEO Specialist <span class="co">— JK Lifestyle Ltd</span></h3>
-          <p>Lead SEO and digital marketing across technical SEO, on-page optimization, and content strategy. Apply AEO and GEO alongside traditional SEO, using semantic SEO, topical authority, structured data, and E-E-A-T, so that pages rank on Google and are cited in AI-generated answers. Named Top Performer of the Month in July 2025.</p>
-        </div>
-      </li>
-      <li class="exp reveal">
-        <span class="exp-num">02</span>
-        <div class="exp-date">Jul 2023 — Present</div>
-        <div class="exp-body">
-          <h3>Independent SEO Consultant <span class="co">— Upwork &amp; direct clients</span></h3>
-          <p>Deliver SEO strategy, AI-ready content, WordPress and Shopify optimization, and custom automation for clients worldwide. Combine search strategy, data pipelines, and web execution in one engagement, so clients work with one specialist instead of several vendors. 5.0 Upwork rating.</p>
-        </div>
-      </li>
-      <li class="exp reveal">
-        <span class="exp-num">03</span>
-        <div class="exp-date">May 2021 — Jun 2025 · 4 yrs</div>
-        <div class="exp-body">
-          <h3>Digital Marketing &amp; Local SEO Specialist <span class="co">— Print Britannia, London</span></h3>
-          <p>Developed the SEO and content strategy that ranked high-value commercial keywords and turned organic traffic into revenue. Built keyword clusters, internal linking, and conversion-focused landing pages; grew local visibility through Google Business Profile and citation building; and managed Google Ads, social media, and email campaigns, tracking results in Google Analytics, Search Console, and Semrush.</p>
-        </div>
-      </li>
-      <li class="exp reveal">
-        <span class="exp-num">04</span>
-        <div class="exp-date">Jan 2019 — May 2021 · 2 yrs 4 mos</div>
-        <div class="exp-body">
-          <h3>SEO &amp; Digital Marketing Specialist <span class="co">— Image Retouching Lab</span></h3>
-          <p>Led digital marketing across SEO, PPC, content, and social media. Managed team operations, campaign rollout, and engagement strategy, and improved brand visibility and client acquisition through structured content and search optimization.</p>
-        </div>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ─────────────── CREDENTIALS ─────────────── -->
-<section class="creds-sec">
-  <div class="wrap">
-    <div class="sec-meta">
-      <span><span class="num">06</span> &nbsp; Credentials</span>
-      <span class="dim">Certifications &amp; education</span>
-    </div>
-    <div class="creds-grid">
-      <div class="reveal">
-        <h5>Certifications</h5>
-        <ul>
-          <li>Semrush Academy — SEO Crash Course with Brian Dean <span class="y">2024</span></li>
-          <li>HubSpot Academy — SEO Certification Course <span class="y">2024</span></li>
-          <li>UY Lab, Dhaka — SEO Specialist Course (6 months) <span class="y">2018</span></li>
-        </ul>
-      </div>
-      <div class="reveal">
-        <h5>Education</h5>
-        <ul>
-          <li>LLB — Bangladesh Islami University, Dhaka <span class="y">2019</span></li>
-          <li>HSC — Khilgaon Model University College <span class="y">2015</span></li>
-          <li>SSC — Haider Ali School and College <span class="y">2013</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ─────────────── RECOGNITION ─────────────── -->
-<section id="recognition" class="recognition-sec">
-  <div class="wrap">
-    <div class="sec-meta">
-      <span><span class="num">07</span> &nbsp; Recognition</span>
-      <span class="dim">Receipts, rankings, results</span>
-    </div>
-    <h2 class="act-h reveal">The proof, <em>not just the pitch.</em></h2>
-    <p class="rec-intro reveal">Evidence that the claims on this site are backed by real results: an award, search rankings, analytics, performance scores, and an unusual one, a Wikidata entry.</p>
-
-    <div class="rec-grid">
-
-      <article class="rec-card reveal">
-        <div class="rec-head">
-          <div class="rec-icon">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="8" r="5"/>
-              <path d="M8.5 12L7 21l5-3 5 3-1.5-9"/>
-            </svg>
-          </div>
-          <span class="rec-label">Award</span>
-        </div>
-        <div class="rec-value">Top Performer of the Month</div>
-        <div class="rec-meta">JK Lifestyle Ltd &middot; July 2025 &middot; awarded to Muraduzzaman</div>
-      </article>
-
-      <article class="rec-card reveal">
-        <div class="rec-head">
-          <div class="rec-icon">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="10" cy="10" r="6"/>
-              <line x1="14.5" y1="14.5" x2="20" y2="20"/>
-              <polyline points="7 11 9 9 11 11 13 7"/>
-            </svg>
-          </div>
-          <span class="rec-label">SERP</span>
-        </div>
-        <div class="rec-value">USA rank #1</div>
-        <div class="rec-meta">Google &middot; high-intent commercial keyword</div>
-      </article>
-
-      <article class="rec-card reveal">
-        <div class="rec-head">
-          <div class="rec-icon">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="9"/>
-              <path d="M3 12h18M12 3c2.5 3 4 6.5 4 9s-1.5 6-4 9c-2.5-3-4-6.5-4-9s1.5-6 4-9z"/>
-            </svg>
-          </div>
-          <span class="rec-label">Reach</span>
-        </div>
-        <div class="rec-value">6 countries / 30 days</div>
-        <div class="rec-meta">GA4 &middot; DE &middot; UK &middot; FR &middot; TR &middot; US &middot; SE</div>
-      </article>
-
-      <article class="rec-card reveal">
-        <div class="rec-head">
-          <div class="rec-icon">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M4 20V10m6 10V4m6 16v-8m-11 8h17"/>
-            </svg>
-          </div>
-          <span class="rec-label">Lighthouse</span>
-        </div>
-        <div class="rec-value">95 perf &middot; 100 best-practices</div>
-        <div class="rec-meta">Client mobile site &middot; third-party verified</div>
-      </article>
-
-      <article class="rec-card reveal">
-        <div class="rec-head">
-          <div class="rec-icon">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polygon points="12 2 15 8 22 9 17 14 18 21 12 18 6 21 7 14 2 9 9 8"/>
-            </svg>
-          </div>
-          <span class="rec-label">Upwork</span>
-        </div>
-        <div class="rec-value">5.0 rating &middot; retained</div>
-        <div class="rec-meta">Full-time engagement since July 2023 &middot; verified client</div>
-      </article>
-
-      <article class="rec-card reveal">
-        <div class="rec-head">
-          <div class="rec-icon">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="9"/>
-              <path d="M12 3v18M3 12h18M5.5 7.5h13M5.5 16.5h13"/>
-            </svg>
-          </div>
-          <span class="rec-label">Wikidata</span>
-        </div>
-        <div class="rec-value">Listed as an entity</div>
-        <div class="rec-meta">An unusual credential for an independent specialist</div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ─────────────── PRAISE ─────────────── -->
-<section id="praise" class="praise-sec">
-  <div class="wrap">
-    <div class="sec-meta">
-      <span><span class="num">08</span> &nbsp; Praise</span>
-      <span class="dim">Verified Upwork review</span>
-    </div>
-
-    <figure class="featured-quote reveal">
-      <div class="quote-credibility">
-        <span class="qc-num">$120,000+</span><span class="qc-cap">spent on Upwork</span>
-        <span class="qc-sep">·</span>
-        <span class="qc-num">250+</span><span class="qc-cap">providers hired</span>
-        <span class="qc-sep">·</span>
-        <span class="qc-num">5.0</span><span class="qc-cap">rating, retained since 2023</span>
-      </div>
-
-      <p class="pull-quote">
-        <em>&ldquo;By&nbsp;far&nbsp;the&nbsp;best web&nbsp;designer I&nbsp;have&nbsp;ever come&nbsp;across.&rdquo;</em>
-      </p>
-
-      <blockquote class="quote-body">
-        <p>
-          I have had the pleasure of working with Muraduz on several websites. Although our journey began with a few challenges, he approached me with a genuine request to finish the project and showcase his skills. From that point on he has consistently impressed me with his professionalism, expertise, and dedication to delivering high-quality work — and has now become a valued full-time member of my team.
-        </p>
-        <p>
-          Muraduz demonstrates an impressive level of technical proficiency while exhibiting great respect and communication skills. He consistently completes tasks well ahead of schedule, surpassing my expectations every time. His attention to detail and ability to bring my ideas to life on the web is truly remarkable.
-        </p>
-        <p>
-          I have worked with numerous web designers over the years, but none have been as reliable, efficient, and talented. If you're looking for a web designer who will exceed your expectations, I highly recommend working with him.
-        </p>
-      </blockquote>
-
-      <figcaption class="quote-caption">
-        <div class="qc-line">
-          <span class="qc-dot"></span>
-          <strong>MyTown Mysteries</strong>
-        </div>
-        <span class="qc-role">Full-time engagement since Jul 2023 · Verified Upwork client · 5.0 rating</span>
-        <a class="qc-link" href="https://www.upwork.com/freelancers/~018280ef5078222f43" target="_blank" rel="noopener">
-          Read the full review on Upwork <span>↗</span>
-        </a>
-      </figcaption>
-    </figure>
-
-    <div class="praise-cta reveal">
-      <a href="#home-form" class="praise-cta-link">
-        <span>Like the kind of work this client describes? Start a project</span>
-        <span class="pc-arrow">→</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-</div><!-- /.act-two -->
-
-<!-- ══════════════════════════════════════════════════════════════
-     FAQ — mirrored in FAQPage JSON-LD above (for AI search citation)
-     ══════════════════════════════════════════════════════════════ -->
-<section class="faq-sec" id="faq" style="padding:120px 0;background:var(--ink);border-top:1px solid rgba(28,26,22,0.1);">
-  <div class="wrap">
-    <div class="sec-meta light">
-      <span><span class="num">08</span> &nbsp; FAQ</span>
-      <span class="dim">Common questions</span>
-    </div>
-    <h2 class="act-h reveal">Common questions.</h2>
-
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:36px 40px;margin-top:40px;max-width:1100px;">
-      <div class="reveal">
-        <h3 style="font-family:var(--f-display);font-weight:400;font-size:clamp(18px,1.8vw,22px);color:var(--paper);margin-bottom:10px;">What is an SEO / AEO / GEO specialist?</h3>
-        <p style="font-size:14px;line-height:1.7;color:rgba(28,26,22,0.85);">Someone who ranks pages on Google (SEO), wins placement in AI answer boxes (AEO), and earns citations in generative AI engines (GEO). I apply all three as one strategy, owning the full loop: audit, plan, execute, measure.</p>
-      </div>
-
-      <div class="reveal">
-        <h3 style="font-family:var(--f-display);font-weight:400;font-size:clamp(18px,1.8vw,22px);color:var(--paper);margin-bottom:10px;">Who is Muraduzzaman?</h3>
-        <p style="font-size:14px;line-height:1.7;color:rgba(28,26,22,0.85);">Senior SEO Specialist at JK Lifestyle Ltd, based in Dhaka, Bangladesh. 5+ years of experience in technical, on-page, and off-page SEO, now applying AEO and GEO for visibility in AI search. 5.0 Upwork rating, with a US client retaining me full-time since 2023.</p>
-      </div>
-
-      <div class="reveal">
-        <h3 style="font-family:var(--f-display);font-weight:400;font-size:clamp(18px,1.8vw,22px);color:var(--paper);margin-bottom:10px;">What services do you offer?</h3>
-        <p style="font-size:14px;line-height:1.7;color:rgba(28,26,22,0.85);">SEO, AEO, and GEO. The most common engagements are technical SEO audits and rebuilds, content architecture and internal linking, structured data, local SEO with Google Business Profile, e-commerce SEO through Google Merchant Center, WordPress and Shopify optimization, and AEO and GEO work for visibility in AI answer boxes and generative AI search.</p>
-      </div>
-
-      <div class="reveal">
-        <h3 style="font-family:var(--f-display);font-weight:400;font-size:clamp(18px,1.8vw,22px);color:var(--paper);margin-bottom:10px;">Where are you based?</h3>
-        <p style="font-size:14px;line-height:1.7;color:rgba(28,26,22,0.85);">Dhaka, Bangladesh, working remotely with clients in the US, UK, Germany, France, Turkey, and Sweden (organic reach verified in GA4). Time zone: Asia/Dhaka (GMT+6). I am comfortable overlapping with US and EU working hours.</p>
-      </div>
-
-      <div class="reveal">
-        <h3 style="font-family:var(--f-display);font-weight:400;font-size:clamp(18px,1.8vw,22px);color:var(--paper);margin-bottom:10px;">What is the difference between SEO, AEO, and GEO?</h3>
-        <p style="font-size:14px;line-height:1.7;color:rgba(28,26,22,0.85);">SEO ranks your pages in Google's search results. AEO (answer engine optimization) wins placement in direct answers such as featured snippets and AI answer boxes. GEO (generative engine optimization) earns citations in AI-generated answers. They build on each other: sound technical SEO and clear, structured content are the base for AEO and GEO.</p>
-      </div>
-
-      <div class="reveal">
-        <h3 style="font-family:var(--f-display);font-weight:400;font-size:clamp(18px,1.8vw,22px);color:var(--paper);margin-bottom:10px;">Are you available for hire?</h3>
-        <p style="font-size:14px;line-height:1.7;color:rgba(28,26,22,0.85);">Yes, for select freelance and contract engagements. The best fit is startups under ~$5M ARR, mid-market growth teams, and agencies subcontracting specialist work. <a href="contact/" style="color:var(--copper);">Start here</a>.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════════════════════════════════════════════════════
-     ACT III — DARK CLOSE
-     ══════════════════════════════════════════════════════════════ -->
-<section class="close" id="contact">
-  <div class="wrap">
-    <div class="sec-meta light">
-      <span><span class="num">09</span> &nbsp; Get in touch</span>
-      <span class="dim"><span class="live-dot contact-status-dot"></span>Available · 1–2 day response</span>
-    </div>
-    <h2 class="close-h reveal">
-      If you'd like to work together,<br>
-      <em>say hello.</em>
-    </h2>
-    <p class="manifesto reveal">
-      I am currently available for select engagements: technical SEO, content and on-page work, local and e-commerce SEO, and AEO and GEO for AI search, handled by one person who can see all the moving parts.
-    </p>
-
-    <form id="home-form"
-          class="home-form reveal"
-          action="https://formsubmit.co/mjrifat54@gmail.com"
-          method="POST">
-      <input type="hidden" name="_subject"  value="New inquiry from mjrifat.com (homepage)">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha"  value="false">
-      <input type="hidden" name="_next"     value="/contact/?sent=1">
-
-      <div class="cf-hp" aria-hidden="true">
-        <label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
-        <label>Website<input type="url" name="url" tabindex="-1" autocomplete="off"></label>
-      </div>
-
-      <div class="cf-row two">
-        <div class="cf-field">
-          <label for="hf-name">Your name</label>
-          <input id="hf-name" name="name" type="text" required autocomplete="name" minlength="2" maxlength="100" placeholder="Jane Doe">
-        </div>
-        <div class="cf-field">
-          <label for="hf-email">Email</label>
-          <input id="hf-email" name="email" type="email" required autocomplete="email" maxlength="120" placeholder="jane@company.com">
-        </div>
-      </div>
-      <div class="cf-field">
-        <label for="hf-message">What do you need help with?</label>
-        <textarea id="hf-message" name="message" rows="4" required minlength="20" maxlength="2000" placeholder="The shorter the brief, the better. Goals, blockers, timeline — just enough so I can reply usefully."></textarea>
-      </div>
-      <div class="hf-actions">
-        <button type="submit" class="close-cta primary">
-          <span>Send inquiry</span>
-          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round"/></svg>
-        </button>
-        <span class="hf-fineprint">Goes straight to my inbox. No newsletter, no auto-DM, no CRM.</span>
-      </div>
-    </form>
-
-    <div class="close-actions close-actions--after-form reveal">
-      <a href="muraduzzaman-cv-portfolio.pdf" download="muraduzzaman-cv-portfolio.pdf" class="close-cta">
-        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 4v12m0 0l-5-5m5 5l5-5M4 20h16" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round"/></svg>
-        <span>Download CV</span>
-      </a>
-      <a href="tel:+8801917286515" class="close-cta">
-        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linejoin="round"/></svg>
-        <span>+880 1917 286 515</span>
-      </a>
-    </div>
-    <p class="cv-hint reveal">
-      <em>Two versions of the CV:</em>
-      the <strong>portfolio</strong> PDF matches this site's dark aesthetic (best for founder-clients and creative agencies);
-      the <strong>ATS</strong> PDF is single-column, plain-contrast, and safe for Workday / Greenhouse / Lever resume parsers.
-    </p>
-
-    <div class="contact-grid">
-      <a class="c-item c-item--primary reveal" href="#home-form">
-        <span class="c-label">Project inquiry · 1–2 day reply</span>
-        <span class="c-value">Start here →</span>
-        <span class="c-arrow">→</span>
-      </a>
-      <a class="c-item reveal" href="tel:+8801917286515">
-        <span class="c-label">Phone</span>
-        <span class="c-value">+880 1917 286 515</span>
-        <span class="c-arrow">→</span>
-      </a>
-      <a class="c-item reveal" href="https://wa.me/8801310429518" target="_blank" rel="noopener">
-        <span class="c-label">WhatsApp</span>
-        <span class="c-value">+880 1310 429 518</span>
-        <span class="c-arrow">→</span>
-      </a>
-      <a class="c-item reveal" href="https://github.com/MuraduzzamanRifat" target="_blank" rel="noopener">
-        <span class="c-label">GitHub</span>
-        <span class="c-value">@MuraduzzamanRifat</span>
-        <span class="c-arrow">→</span>
-      </a>
-      <a class="c-item reveal" href="https://www.upwork.com/freelancers/~018280ef5078222f43" target="_blank" rel="noopener">
-        <span class="c-label">Upwork · Hire directly</span>
-        <span class="c-value">View profile</span>
-        <span class="c-arrow">→</span>
-      </a>
-      <a class="c-item reveal" href="https://www.linkedin.com/in/md-muraduzzaman-4a581410a/" target="_blank" rel="noopener">
-        <span class="c-label">LinkedIn</span>
-        <span class="c-value">md-muraduzzaman</span>
-        <span class="c-arrow">→</span>
-      </a>
-      <div class="c-item non-link reveal">
-        <span class="c-label">Based in</span>
-        <span class="c-value">Dhaka · working globally</span>
-        <span class="c-arrow">·</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer class="site-foot">
-  <div class="wrap">
-
-    <div class="sf-banner">
-      <span class="live-dot"></span>
-      <span class="sf-banner-msg"><strong>Currently available</strong> for select projects · 1–2 day reply</span>
-      <a class="sf-banner-cta" href="#home-form">Start a project →</a>
-    </div>
-
-    <div class="sf-top">
-      <div class="sf-col">
-        <h5>Muraduzzaman</h5>
-        <p>SEO / AEO / GEO specialist, Dhaka. Search rankings and AI-search visibility, delivered by one operator.</p>
-      </div>
-      <div class="sf-col">
-        <h5>Navigate</h5>
-        <ul>
-          <li><a href="about/">About</a></li>
-          <li><a href="work/">Work</a></li>
-          <li><a href="services/">Services</a></li>
-          <li><a href="praise/">Praise</a></li>
-          <li><a href="contact/">Contact</a></li>
-        </ul>
-      </div>
-      <div class="sf-col">
-        <h5>More</h5>
-        <ul>
-          <li><a href="experience/">Experience</a></li>
-          <li><a href="credentials/">Credentials</a></li>
-          <li><a href="recognition/">Recognition</a></li>
-        </ul>
-      </div>
-      <div class="sf-col">
-        <h5>Channels</h5>
-        <ul>
-          <li><a href="contact/">Contact</a></li>
-          <li><a href="https://github.com/MuraduzzamanRifat" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://www.upwork.com/freelancers/~018280ef5078222f43" target="_blank" rel="noopener">Upwork</a></li>
-          <li><a href="https://www.linkedin.com/in/md-muraduzzaman-4a581410a/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="muraduzzaman-cv-portfolio.pdf" download>Download CV</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="sf-bottom">
-      <span>© 2026 Muraduzzaman <span class="copper">·</span> Dhaka, Bangladesh <span class="copper">·</span> <a href="/privacy/">Privacy</a> <span class="copper">&middot;</span> <a href="/terms/">Terms</a></span>
-      <span><a href="https://github.com/MuraduzzamanRifat/mj" target="_blank" rel="noopener">Source on GitHub</a></span>
+    <div class="foot-small">
+      <span>© 2026 Muraduzzaman · Dhaka, Bangladesh · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span>
+      <span><a href="experience/">Experience</a> · <a href="credentials/">Credentials</a> · <a href="recognition/">Recognition</a></span>
     </div>
   </div>
 </footer>
 
-<!-- ══════════ APP ══════════ -->
-<script type="importmap">
-{
-  "imports": {
-    "three": "./vendor/three-0.160.0.module.min.js"
+<script>
+/* Scroll-linked motion for the coin stage: the coin turns, the cards drift. Skipped for reduced motion. */
+(function () {
+  var stage = document.querySelector('.stage'), spin = document.querySelector('.coin-spin'), shadow = document.querySelector('.coin-shadow');
+  var floats = [].slice.call(document.querySelectorAll('.float'));
+  if (!stage || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var r = stage.getBoundingClientRect(), span = r.height - innerHeight;
+    var p = Math.min(1, Math.max(0, -r.top / span));
+    var deg = -25 + p * 385;
+    spin.style.setProperty('--turn', deg + 'deg');
+    shadow.style.setProperty('--shadow', (0.35 + 0.65 * Math.abs(Math.cos(deg * Math.PI / 180))).toFixed(3));
+    floats.forEach(function (f) { f.style.setProperty('--drift', ((p - 0.5) * f.dataset.speed * 2).toFixed(1)); });
   }
-}
+  addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener('resize', update);
+  update();
+})();
 </script>
-<script type="module" src="app.js"></script>
 <a class="wa-float" href="https://wa.me/8801310429518" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 1.67c2.2 0 4.26.86 5.82 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.2-.32a8.19 8.19 0 0 1-1.26-4.38c.01-4.54 3.7-8.24 8.25-8.24zM8.53 7.33c-.16 0-.43.06-.66.31-.22.25-.87.86-.87 2.07 0 1.22.89 2.39 1 2.56.14.17 1.76 2.67 4.25 3.73.59.27 1.05.42 1.41.53.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.27-.25-.14-1.47-.74-1.69-.82-.23-.08-.37-.12-.56.12-.16.25-.64.81-.78.97-.15.17-.29.19-.53.07-.26-.13-1.06-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.12-.24-.01-.39.11-.5.11-.11.27-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.11-.56-1.35-.77-1.84-.2-.48-.4-.42-.56-.43-.14 0-.3-.01-.47-.01z"/></svg>
   <span>Chat</span>
