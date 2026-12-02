@@ -4068,3 +4068,18 @@ body.has-custom-cursor { cursor: auto; }
   background: radial-gradient(90% 55% at 50% 115%, rgba(241,220,140,0.6), transparent 70%) padding-box,
               linear-gradient(#FFFFFF, #FFFFFF) padding-box, var(--gold-grad) border-box !important;
 }
+
+/* ── MJ emblem: gold coin turning in 3D, replaces the flat ring ── */
+.hero::after { display: none; }
+.mj-emblem { position: relative; width: clamp(230px, 34vw, 480px); aspect-ratio: 1; margin: 36px auto 16px; perspective: 1200px; }
+.mj-spin { position: absolute; inset: 0; transform-style: preserve-3d; animation: mjTurn 9s linear infinite; }
+.mj-layer { position: absolute; inset: 0; width: 100%; height: 100%; --face: #7A5E17;
+  transform: translateZ(calc((var(--i) - 6.5) * 1.6px)); filter: drop-shadow(0 0 0 transparent); }
+.mj-layer:nth-child(even) { --face: #8C6D1F; }
+.mj-layer:first-child { --face: url(#mjGold); transform: translateZ(-11px) rotateY(180deg); }   /* back face, reads the right way round */
+.mj-layer:last-child  { --face: url(#mjGold); transform: translateZ(11px); filter: drop-shadow(0 0 18px rgba(241,220,140,0.55)); }
+.mj-shadow { position: absolute; left: 15%; right: 15%; bottom: -18px; height: 22px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(140,109,31,0.35), transparent); animation: mjShadow 9s linear infinite; }
+@keyframes mjTurn { from { transform: rotateX(8deg) rotateY(0deg); } to { transform: rotateX(8deg) rotateY(360deg); } }
+@keyframes mjShadow { 25%, 75% { transform: scaleX(0.35); } 0%, 50%, 100% { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .mj-spin { animation: none; transform: rotateX(8deg) rotateY(-22deg); } .mj-shadow { animation: none; } }

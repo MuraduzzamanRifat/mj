@@ -359,6 +359,23 @@ window.addEventListener('load', function () {
     </p>
   </div>
 
+  <!-- MJ emblem: a gold coin that turns in 3D (stacked layers give it thickness) -->
+  <div class="mj-emblem" aria-hidden="true">
+    <svg width="0" height="0" style="position:absolute">
+      <defs>
+        <linearGradient id="mjGold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#8C6D1F"/><stop offset=".35" stop-color="#C9A227"/><stop offset=".55" stop-color="#F7E7A6"/><stop offset=".75" stop-color="#C9A227"/><stop offset="1" stop-color="#7A5E17"/>
+        </linearGradient>
+        <symbol id="mjMark" viewBox="0 0 240 240">
+          <circle cx="120" cy="120" r="104" fill="none" stroke-width="22" style="stroke:var(--face)"/>
+          <text x="120" y="122" text-anchor="middle" dominant-baseline="central" font-family="Anton, Impact, sans-serif" font-size="104" letter-spacing="2" style="fill:var(--face)">MJ</text>
+        </symbol>
+      </defs>
+    </svg>
+    <div class="mj-spin"><svg class="mj-layer" style="--i:0" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:1" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:2" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:3" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:4" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:5" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:6" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:7" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:8" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:9" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:10" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:11" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:12" viewBox="0 0 240 240"><use href="#mjMark"/></svg><svg class="mj-layer" style="--i:13" viewBox="0 0 240 240"><use href="#mjMark"/></svg></div>
+    <div class="mj-shadow"></div>
+  </div>
+
   <!-- credibility strip — four numbers that count up on load -->
   <div class="hero-metrics" id="heroMetrics">
     <div class="metric">
