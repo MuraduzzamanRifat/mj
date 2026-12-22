@@ -36,13 +36,13 @@ window.addEventListener('load', function () {
 <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..800&family=Anek+Bangla:wght@400;500;700;800&display=swap">
 <style>
 :root{color-scheme:light;--bg:light-dark(#fff,#101412);--ink:light-dark(#14201a,#eef3ef);--soft:light-dark(#51605a,#a9b7af);--line:light-dark(#d9e0dc,#2c3631);--tint:light-dark(#f1f5f2,#182019)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Anek Bangla","Noto Sans Bengali",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Onest","Anek Bangla","Noto Sans Bengali",system-ui,sans-serif;overflow-x:clip}
 .in{max-width:1240px;margin:auto;padding:0 max(20px,4vw)}
 h1,h2,h3,p,figure,ul{margin:0}
 h1{font-size:clamp(34px,4.6vw,52px);line-height:1.05;font-weight:800;text-wrap:balance}
@@ -50,7 +50,7 @@ h2{font-size:clamp(32px,4vw,46px);line-height:1.05;font-weight:800}
 h3{font-size:23px;line-height:1.2;font-weight:700;margin-bottom:12px}
 img{display:block;width:100%;height:auto}
 a{color:inherit}a:focus-visible,summary:focus-visible,.bar:focus-visible{outline:3px solid var(--c,#f0b323);outline-offset:2px}
-.hero{background:#0d2016;color:#fff;padding:clamp(32px,5vw,68px) 0}
+.hero{background:#16181d;color:#fff;padding:clamp(32px,5vw,68px) 0}
 .hero .in{display:grid;grid-template-columns:5fr 6fr;gap:clamp(28px,4vw,60px);align-items:center}
 .hero p{margin:18px 0 24px;max-width:56ch;color:#e0ece3}
 .hero nav{display:flex;flex-wrap:wrap;gap:10px}
@@ -73,7 +73,7 @@ a{color:inherit}a:focus-visible,summary:focus-visible,.bar:focus-visible{outline
 .bar{flex:1;height:100%;display:flex;align-items:end;position:relative}
 .bar i{display:block;width:100%;max-width:34px;margin:auto auto 0;background:var(--c);border-radius:4px 4px 0 0;position:relative}
 .bar.part i{opacity:.4}
-.bar i span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font:700 14px/1.5 "Anek Bangla",sans-serif;white-space:nowrap;display:none}
+.bar i span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font:700 14px/1.5 "Onest","Anek Bangla",sans-serif;white-space:nowrap;display:none}
 .bar.lab i span,.bar:hover i span,.bar:focus i span{display:block}
 .bar:hover i span,.bar:focus i span{background:var(--ink);color:var(--bg);padding:0 7px;border-radius:4px;z-index:2}
 .x{display:flex;gap:2px;color:var(--soft);font-size:13px;margin:4px 0 10px}.x span{flex:1;text-align:center}
@@ -95,10 +95,53 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weig
 @media(max-width:560px){.ba th,.ba td{padding:12px 10px!important}.x{font-size:13px}.x span:nth-child(even){visibility:hidden}table{font-size:14px}.chart{height:170px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-.bar0{border-bottom:1px solid var(--line)}.bar0 .in{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px}
+.bar0{background:#fff;color:#16181d}.bar0 .in{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px}
 .bar0 a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-weight:700}.bar0 nav{display:flex;gap:22px}
-.end{padding:clamp(34px,4vw,60px) 0}.end h2{font-size:32px}.end p{margin:10px 0 18px}.end .go{display:inline-flex;align-items:center;min-height:48px;padding:4px 24px;border-radius:99px;background:#14201a;color:#fff;text-decoration:none;font-weight:700}
+.end{padding:clamp(34px,4vw,60px) 0}.end h2{font-size:32px}.end p{margin:10px 0 18px}.end .go{display:inline-flex;align-items:center;min-height:48px;padding:4px 24px;border-radius:99px;background:#16181d;color:#fff;text-decoration:none;font-weight:700}
 .end .more{margin:26px 0 0}.end .more a{display:inline-block;padding:10px 0;margin-right:22px}
+
+/* ── shared with the home page: header, footer, WhatsApp, gold words ── */
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:#16181d;padding:12px;z-index:99}
+.top,.foot,.wa{font:400 18px/1.55 "Onest","Noto Sans",system-ui,sans-serif;letter-spacing:0;text-align:start}
+.top{position:relative;z-index:5;background:#fff;color:#16181d;padding:0;margin:0;border:0;display:block}
+.top .in,.foot .in{max-width:1320px;margin:auto;padding-inline:max(20px,4.5vw);opacity:1;transform:none}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
+.top a{text-decoration:none;font-weight:600;font-size:18px;min-height:44px;display:inline-flex;align-items:center;color:#16181d;border:0;padding:0;margin:0;background:none}
+.top a:hover,.top a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}.top a[aria-current]{text-decoration-color:#ffc21a}
+.top .name{font-size:22px}.top .name:hover{text-decoration:none}
+.top nav{display:flex;align-items:center;gap:clamp(14px,2.2vw,32px)}
+.foot{background:#fff;color:#16181d;border-top:1px solid #e3e4e8;padding:44px 0;margin:0;font-size:17px}
+.foot .in{display:grid;gap:22px}.foot nav{display:flex;flex-wrap:wrap;gap:4px 26px}
+.foot a,.foot p a{border:0;display:inline-block;padding:9px 0;margin:0;color:#16181d;text-underline-offset:4px;text-decoration:underline;text-decoration-thickness:1px;font-size:17px}
+.foot p{margin:0;color:#5b606b;font-size:17px}
+.wa{position:fixed;right:20px;bottom:20px;z-index:6;background:#0b7a43;color:#fff;text-decoration:none;font-weight:700;padding:9px 20px;border-radius:99px;border:2px solid #fff}
+mark{background:linear-gradient(100deg,#a86f00,#d59000 50%,#b87a00);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:1000px){.top .in{flex-wrap:wrap;gap:0 20px;padding-block:10px}.top nav{flex-wrap:wrap;gap:0 18px}}
+@media(max-width:560px){.top nav{width:100%;justify-content:space-between;gap:0 6px}.top nav a{font-size:15.5px}.wa{right:14px;bottom:14px}}
+@media(max-width:374px){.top nav{gap:0 4px}.top nav a{font-size:14.5px}}
+
+/* ── case study in the home page's style: the client's colour is only a glow and the charts ── */
+h1,h2{font-weight:600;letter-spacing:-.05em}h3{font-weight:600;letter-spacing:-.025em}
+:root{--ink:#16181d;--soft:#5b606b;--line:#e3e4e8;--tint:#f5f5f7}
+.in{max-width:1320px;padding-inline:max(20px,4.5vw)}
+.head{color:var(--ink);padding:clamp(36px,5vw,76px) 0 0;overflow:clip;background:radial-gradient(48% 74% at 74% 100%,color-mix(in srgb,var(--l) 32%,transparent),transparent),linear-gradient(#fff,#f1f1f4)}
+.head .in{grid-template-columns:1fr 1.2fr;gap:clamp(28px,4vw,64px);align-items:end}
+.head .in>div{padding-bottom:clamp(36px,5vw,76px);align-self:center}
+.head h1{font-size:clamp(36px,4.5vw,66px);line-height:1.04}.head .role{font-weight:600;border-left:4px solid #ffc21a;padding-left:16px;margin:24px 0 0}
+.head p{max-width:52ch}.head img{border:11px solid #d5d7dd;border-bottom:0;border-radius:22px 22px 0 0;box-shadow:0 0 0 1px #0002,0 40px 90px -20px color-mix(in srgb,var(--l) 60%,#0007)}
+.head a{display:inline-flex;align-items:center;min-height:52px;padding:6px 26px;border-radius:99px;background:#16181d;color:#fff;text-decoration:none;font-weight:700;margin-top:8px}.head a:hover{background:#fff;color:#16181d;box-shadow:0 0 0 1px #16181d}
+.body>div>h3,.two>div>h3{font-size:clamp(25px,2.3vw,34px);letter-spacing:-.04em;margin-bottom:16px}
+.three{gap:20px}.three>div{border:0;border-radius:28px;background:linear-gradient(#f7f7f9,#eeeef2);padding:28px 30px}
+.three b{font-weight:600;letter-spacing:-.055em;color:var(--ink)}.reach b{font-weight:600;letter-spacing:-.045em;color:var(--ink);font-size:44px}
+.story>div{background:none;padding:18px 0 0;border-top:1px solid #0000002e;border-radius:0}.story h3{font-size:23px}
+.ba td:not(:first-child){font-weight:600;letter-spacing:-.04em}.ba tr:first-child th:last-child{border-radius:20px 20px 0 0}.ba tbody tr:last-child td:last-child{border-radius:0 0 20px 20px}
+.ba tr:first-child th:nth-child(2){border-radius:20px 0 0}.ba tbody tr:last-child td:nth-child(2){border-radius:0 0 0 20px}.ba{border-collapse:separate;border-spacing:0}
+figure img{border:0;border-radius:20px;box-shadow:0 0 0 1px #0000000f,0 30px 60px -40px #0004}
+.how{padding:clamp(56px,7vw,100px) 0}.how h2,.end h2{font-size:clamp(32px,4.2vw,58px)}.how .three>div{background:#fff;box-shadow:0 30px 60px -40px #0003}
+.end{padding:clamp(56px,7vw,110px) 0;background:radial-gradient(60% 90% at 12% 100%,#ffe39a,transparent),#f7f7f9}.end p{font-size:20px}.end .go{min-height:52px}
+@media(max-width:820px){.head .in{grid-template-columns:minmax(0,1fr)}.head .in>div{padding-bottom:0}.head img{border-width:7px;border-radius:14px 14px 0 0}}
+
+@media(max-width:900px){.wa{position:static;display:block;width:max-content;min-height:0;margin:0 auto 28px;padding:11px 26px}}
 </style>
 <script type="application/ld+json">
 {
@@ -150,12 +193,19 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weig
 </script>
 </head>
 <body>
-<header class="bar0"><div class="in"><a href="../../">Muraduzzaman</a><nav aria-label="Site"><a href="../">All work</a><a href="../../contact/">Contact</a></nav></div></header>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+  <a class="name" href="/">Muraduzzaman</a>
+  <nav aria-label="Main">
+    <a href="/work/" aria-current="true">Work</a><a href="/services/">Services</a><a href="/about/">About</a><a href="/journal/">Journal</a>
+    <a class="keep" href="/muraduzzaman-cv-portfolio.pdf">CV</a><a class="keep" href="/contact/">Contact</a>
+  </nav>
+</div></header>
 <main id="main"><section class="case" id="hr" style="--l:#04508f;--d:#6db0e8">
-<div class="head"><div class="in"><div><h1>787% more Google clicks in ten months at Health Revolution</h1><p class="role">Website design, build, SEO, AEO and GEO</p><p>A lifestyle medicine clinic and diagnostic lab in Aftabnagar, Dhaka. I built the website from zero, starting the year at 136 clicks a month, and grew it with clear clinic pages and articles that answer patients’ questions.</p><a href="https://healthrevolutionltd.com/">healthrevolutionltd.com</a></div><img src="../../media/case/hr-home.webp" width="1440" height="900" alt="Health Revolution home page with a seminar photo and appointment button"></div></div>
+<div class="head"><div class="in"><div><h1><mark>787% more</mark> Google clicks in ten months at Health Revolution</h1><p class="role">Website design, build, SEO, AEO and GEO</p><p>A lifestyle medicine clinic and diagnostic lab in Aftabnagar, Dhaka. I built the website from zero, starting the year at 136 clicks a month, and grew it with clear clinic pages and articles that answer patients’ questions.</p><a href="https://healthrevolutionltd.com/">healthrevolutionltd.com</a></div><img src="../../media/case/hr-home.webp" width="1440" height="900" alt="Health Revolution home page with a seminar photo and appointment button"></div></div>
 <div class="in body"><div class="three"><div><strong>SEO</strong><b>+787%</b><p>Monthly clicks, 136 in January to 1,206 in November. Monthly impressions went from 2,042 to 60,053, about 29 times higher.</p></div><div><strong>AEO</strong><b>90%</b><p>340 of 378 question searches rank in the top 10. Questions are over a third of the site’s top 1,000 searches.</p></div><div><strong>GEO</strong><b>+292%</b><p>Monthly clicks from Google’s generative AI features, 87 in June to 341 in November.</p></div></div>
 <div class="three story"><div><h3>Where it started</h3><p>The site entered Google on 22 December 2025 and got 7 clicks in its first 10 days.</p></div><div><h3>What I did</h3><p>I built clear pages for tests, conditions and doctors, then answered the questions patients type in Bangla and English about the liver, insulin resistance and test prices.</p></div><div><h3>Where it is now</h3><p>By November it had 40 clicks a day and was shown about 2,000 times a day. Two thirds of its top searches do not name the clinic.</p></div></div>
-<div><h3>Before and after</h3><table class="ba"><thead><tr><th></th><th>A year ago, 22–31 Dec 2025</th><th>Now, November 2026</th></tr></thead><tbody><tr><td>Clicks per day</td><td>0.7</td><td>40</td></tr><tr><td>Times shown in Google per day</td><td>14</td><td>2,002</td></tr><tr><td>Clicks from Google AI per month</td><td>87 <small>(June)</small></td><td>341</td></tr></tbody></table><p class="note">The site first appears in Search Console on 22 December 2025, with 7 clicks in its first 10 days.</p></div>
+<div><h3>Before and after</h3><table class="ba"><thead><tr><th></th><th>A year ago, 22–31 Dec 2025</th><th>Now, November 2026</th></tr></thead><tbody><tr><td>Clicks per day</td><td>0.7</td><td>40</td></tr><tr><td>Times shown in Google per day</td><td>14</td><td>2,002</td></tr><tr><td>Clicks from Google AI per month</td><td>87 <small>(June 2026)</small></td><td>341</td></tr></tbody></table><p class="note">The site first appears in Search Console on 22 December 2025, with 7 clicks in its first 10 days.</p></div>
 <div><div class="two"><div><h3>Clicks per month</h3><div class="chart" role="group" aria-label="Clicks per month, 2026"><div tabindex="0" aria-label="Jan: 136" class="bar lab"><i style="height:11.3%"><span>136</span></i></div><div tabindex="0" aria-label="Feb: 183" class="bar"><i style="height:15.2%"><span>183</span></i></div><div tabindex="0" aria-label="Mar: 170" class="bar"><i style="height:14.1%"><span>170</span></i></div><div tabindex="0" aria-label="Apr: 398" class="bar"><i style="height:33.0%"><span>398</span></i></div><div tabindex="0" aria-label="May: 441" class="bar"><i style="height:36.6%"><span>441</span></i></div><div tabindex="0" aria-label="Jun: 638" class="bar"><i style="height:52.9%"><span>638</span></i></div><div tabindex="0" aria-label="Jul: 538" class="bar"><i style="height:44.6%"><span>538</span></i></div><div tabindex="0" aria-label="Aug: 1,073" class="bar lab"><i style="height:89.0%"><span>1,073</span></i></div><div tabindex="0" aria-label="Sep: 852" class="bar"><i style="height:70.6%"><span>852</span></i></div><div tabindex="0" aria-label="Oct: 1,114" class="bar"><i style="height:92.4%"><span>1,114</span></i></div><div tabindex="0" aria-label="Nov: 1,206" class="bar lab"><i style="height:100.0%"><span>1,206</span></i></div><div tabindex="0" aria-label="Dec: 361" class="bar part"><i style="height:29.9%"><span>361</span></i></div></div><div class="x" aria-hidden="true"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div></div><div><h3>Impressions per month</h3><div class="chart" role="group" aria-label="Impressions per month, 2026"><div tabindex="0" aria-label="Jan: 2,042" class="bar lab"><i style="height:3.4%"><span>2,042</span></i></div><div tabindex="0" aria-label="Feb: 4,523" class="bar"><i style="height:7.5%"><span>4,523</span></i></div><div tabindex="0" aria-label="Mar: 3,493" class="bar"><i style="height:5.8%"><span>3,493</span></i></div><div tabindex="0" aria-label="Apr: 5,093" class="bar"><i style="height:8.5%"><span>5,093</span></i></div><div tabindex="0" aria-label="May: 7,524" class="bar"><i style="height:12.5%"><span>7,524</span></i></div><div tabindex="0" aria-label="Jun: 13,725" class="bar"><i style="height:22.9%"><span>13,725</span></i></div><div tabindex="0" aria-label="Jul: 11,557" class="bar"><i style="height:19.2%"><span>11,557</span></i></div><div tabindex="0" aria-label="Aug: 29,124" class="bar lab"><i style="height:48.5%"><span>29,124</span></i></div><div tabindex="0" aria-label="Sep: 27,382" class="bar"><i style="height:45.6%"><span>27,382</span></i></div><div tabindex="0" aria-label="Oct: 50,868" class="bar"><i style="height:84.7%"><span>50,868</span></i></div><div tabindex="0" aria-label="Nov: 60,053" class="bar lab"><i style="height:100.0%"><span>60,053</span></i></div><div tabindex="0" aria-label="Dec: 13,773" class="bar part"><i style="height:22.9%"><span>13,773</span></i></div></div><div class="x" aria-hidden="true"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div></div></div><p class="note">The faded bar is a part month: 1–18 December. Source: Google Search Console.</p>
 <details><summary>Show every month as a table</summary><table><thead><tr><th>2026</th><th>Clicks per month</th><th>Impressions per month</th></tr></thead><tbody><tr><td>Jan</td><td>136</td><td>2,042</td></tr><tr><td>Feb</td><td>183</td><td>4,523</td></tr><tr><td>Mar</td><td>170</td><td>3,493</td></tr><tr><td>Apr</td><td>398</td><td>5,093</td></tr><tr><td>May</td><td>441</td><td>7,524</td></tr><tr><td>Jun</td><td>638</td><td>13,725</td></tr><tr><td>Jul</td><td>538</td><td>11,557</td></tr><tr><td>Aug</td><td>1,073</td><td>29,124</td></tr><tr><td>Sep</td><td>852</td><td>27,382</td></tr><tr><td>Oct</td><td>1,114</td><td>50,868</td></tr><tr><td>Nov</td><td>1,206</td><td>60,053</td></tr><tr><td>Dec</td><td>361</td><td>13,773</td></tr></tbody></table></details></div>
 <figure><img src="../../media/case/hr-gsc.webp" width="1504" height="448" alt="Search Console, 1 January to 18 December 2026, monthly view. Blue is clicks and purple is impressions." loading="lazy"><figcaption>Search Console, 1 January to 18 December 2026, monthly view. Blue is clicks and purple is impressions.</figcaption></figure><figure><img src="../../media/case/hr-ai.webp" width="1504" height="470" alt="Search Console’s generative AI report: 1.2K clicks and 44.6K impressions since 18 May 2026." loading="lazy"><figcaption>Search Console’s generative AI report: 1.2K clicks and 44.6K impressions since 18 May 2026.</figcaption></figure>
@@ -171,5 +221,10 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weig
 <div><strong>GEO</strong><p>Clicks from Google’s generative AI features, which Search Console reports from 18 May 2026. Growth compares June, the first full month, with November. It does not count ChatGPT or other assistants.</p></div>
 </div></div></section>
 <footer class="end"><div class="in"><h2>Want results like these on your site?</h2><p>Tell me the search you want to be found for, and I will tell you what it takes.</p><a class="go" href="../../contact/">Start a conversation</a><p class="more">More case studies: <a href="../jk-lifestyle/">JK Lifestyle</a><a href="../ultimate-organic-life/">Ultimate Organic Life</a></p></div></footer>
+<footer class="foot"><div class="in">
+  <nav aria-label="Footer"><a href="/about/">About</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/praise/">Reviews</a><a href="/journal/">Journal</a><a href="/contact/">Contact</a><a href="/experience/">Experience</a><a href="/credentials/">Credentials</a><a href="/recognition/">Recognition</a><a href="https://www.upwork.com/freelancers/~018280ef5078222f43" target="_blank" rel="noopener">Upwork</a><a href="https://www.linkedin.com/in/md-muraduzzaman-4a581410a/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/MuraduzzamanRifat" target="_blank" rel="noopener">GitHub</a></nav>
+  <p>© 2026 Muraduzzaman (MJ Rifat), Dhaka, Bangladesh. <a href="/privacy/">Privacy</a> and <a href="/terms/">terms</a></p>
+</div></footer>
+<a class="wa" href="https://wa.me/8801917286515" target="_blank" rel="noopener">WhatsApp</a>
 </body>
 </html>

@@ -1,14 +1,14 @@
-# Muraduzzaman — SEO / AEO / GEO Specialist
+# Muraduzzaman - SEO / AEO / GEO Specialist
 
-> Senior SEO Specialist at JK Lifestyle Ltd, based in Dhaka, Bangladesh, and working with clients worldwide. 5+ years of experience in technical SEO, on-page and off-page SEO, semantic SEO, and organic growth strategy, covering global and local SEO, Google Business Profile, and e-commerce through Google Merchant Center. Focused on AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), and AI-powered search: optimizing content for AI answer boxes and citations in generative engines. Also builds the websites and workflow automation that help search results scale.
+> Senior SEO Specialist at JK Lifestyle Ltd, based in Dhaka, Bangladesh, and working with clients worldwide. 7+ years of experience in technical SEO, on-page and off-page SEO, semantic SEO, and organic growth strategy, covering global and local SEO, Google Business Profile, and e-commerce through Google Merchant Center. Focused on AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), and AI-powered search: optimizing content for AI answer boxes and citations in generative engines. Also builds the websites, on WordPress, Elementor Pro and Shopify.
 
 ## What I do
 
-- **SEO** — technical audits, on-page & off-page, keyword strategy, SERP analysis, topical authority, internal linking, Core Web Vitals
-- **Global & Local SEO** — international targeting, Google Business Profile optimization, and local citation building
-- **E-commerce SEO** — Google Merchant Center, Shopping feeds, product and catalog optimization
-- **AEO** — Answer Engine Optimization: structuring content to win AI answer boxes and featured answers
-- **GEO** — Generative Engine Optimization: building entity authority to be cited by ChatGPT, Perplexity, Claude, Gemini, and Google AI Overviews
+- **SEO** - technical audits, on-page & off-page, keyword strategy, SERP analysis, topical authority, internal linking, Core Web Vitals
+- **Global & Local SEO** - international targeting, Google Business Profile optimization, and local citation building
+- **E-commerce SEO** - Google Merchant Center, Shopping feeds, product and catalog optimization
+- **AEO** - Answer Engine Optimization: structuring content to win AI answer boxes and featured answers
+- **GEO** - Generative Engine Optimization: building entity authority to be cited by ChatGPT, Perplexity, Claude, Gemini, and Google AI Overviews
 
 ## Who I work with
 
@@ -19,25 +19,26 @@
 ## Verifiable receipts
 
 - #1 Google ranking in the USA for a high-intent commercial keyword
-- 5.0 Upwork rating; retained full-time by a US client since 2023
-- Top Performer of the Month — JK Lifestyle Ltd, July 2025
+- 5.0 Upwork rating; kept on by a US client since 2023
+- Top Performer of the Month - JK Lifestyle Ltd, July 2025
 - Lighthouse 95 performance / 100 best practices on a client mobile site (third-party verified)
-- Organic reach across six countries in 30 days — GA4: Germany, UK, France, Turkey, US, Sweden
+- Organic reach across six countries in 30 days - GA4: Germany, UK, France, Turkey, US, Sweden
 - Listed on Wikidata as an independent entity
 
 ## Experience
 
-- Senior SEO Specialist — JK Lifestyle Ltd, Dhaka (Jun 2025 – present)
-- Independent SEO Consultant — Upwork & direct clients (Jul 2023 – present)
-- Digital Marketing & Local SEO Specialist — Print Britannia, London, remote (Mar 2021 – Jun 2025)
-- SEO & Digital Marketing Specialist — Image Retouching Lab (Jan 2019 – Mar 2021)
+- Senior SEO Specialist - JK Lifestyle Ltd, Dhaka (Jun 2025 - present)
+- Independent SEO Consultant - Upwork & direct clients (Jul 2023 - present)
+- SEO Specialist, short contract - Funky Kittens, UK (Mar 2025 - Jun 2025)
+- Digital Marketing & Local SEO Specialist - Print Britannia, London, remote (Mar 2021 - Jun 2025)
+- SEO & Digital Marketing Specialist - Image Retouching Lab (Jan 2019 - Mar 2021)
 
 ## Services
 
-- **[Technical SEO audit](https://mjrifat.com/services/technical-seo-audit/)** — crawlability, indexation, site architecture, Core Web Vitals, and structured data, turned into a prioritized fix list.
-- **[SEO reboot](https://mjrifat.com/services/seo-reboot/)** — technical audit, content architecture, internal linking, with AEO and GEO built in.
-- **[AEO & GEO](https://mjrifat.com/services/aeo-geo/)** — content and structured data shaped for featured snippets, AI answer boxes, and citations in AI-generated answers.
-- **[Local & e-commerce SEO](https://mjrifat.com/services/local-ecommerce-seo/)** — Google Business Profile, citations and local landing pages; Google Merchant Center and product feeds.
+- **[Technical SEO audit](https://mjrifat.com/services/technical-seo-audit/)** - crawlability, indexation, site architecture, Core Web Vitals, and structured data, turned into a prioritized fix list.
+- **[SEO reboot](https://mjrifat.com/services/seo-reboot/)** - technical audit, content architecture, internal linking, with AEO and GEO built in.
+- **[AEO & GEO](https://mjrifat.com/services/aeo-geo/)** - content and structured data shaped for featured snippets, AI answer boxes, and citations in AI-generated answers.
+- **[Local & e-commerce SEO](https://mjrifat.com/services/local-ecommerce-seo/)** - Google Business Profile, citations and local landing pages; Google Merchant Center and product feeds.
 
 ## Results
 
@@ -66,8 +67,8 @@
 
 ## Credentials
 
-- Semrush Academy — SEO Crash Course with Brian Dean (2024)
-- HubSpot Academy — SEO Certification Course (2024)
-- UY Lab, Dhaka — SEO Specialist Course, 6 months (2018)
-- LLB — Bangladesh Islami University, Dhaka (2019)
+- Semrush Academy - SEO Crash Course with Brian Dean (2024)
+- HubSpot Academy - SEO Certification Course (2024)
+- UY Lab, Dhaka - SEO Specialist Course, 6 months (2018)
+- LLB - Bangladesh Islami University, Dhaka (2019)
 - Languages: Bangla (native), English (professional), Hindi (conversational)

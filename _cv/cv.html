@@ -2,203 +2,97 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<!-- Source of muraduzzaman-cv-portfolio.pdf. Edit this file, then re-render: npm i puppeteer-core && node _cv/render.mjs _cv/cv.html muraduzzaman-cv-portfolio.pdf. -->
+<!-- Source of muraduzzaman-cv-portfolio.pdf. Edit this file, then re-render: npm i puppeteer-core && node _cv/render.mjs _cv/cv.html muraduzzaman-cv-portfolio.pdf. No wide letter-spacing: hiring software reads spaced-out letters as separate words. -->
 <meta name="robots" content="noindex, nofollow">
 <meta name="author" content="Muraduzzaman">
-<meta name="description" content="CV of Muraduzzaman, SEO and AEO specialist and website builder.">
-<title>Muraduzzaman — SEO, AEO &amp; Website Specialist — CV</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<meta name="description" content="CV of Muraduzzaman, SEO, AEO and GEO specialist and website builder.">
+<title>Muraduzzaman — SEO, AEO, GEO &amp; Website Specialist — CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400..700&display=swap" rel="stylesheet">
 <style>
   @page { size: A4; margin: 0; }
-  :root { --ink:#111114; --paper:#EEE7D8; --copper:#BD5A33; --copper-l:#D8784F; --dim:rgba(238,231,216,0.62); --hair:rgba(238,231,216,0.2); }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  body { background: var(--ink); color: var(--paper); font-family: "JetBrains Mono", monospace; font-size: 8.4pt; line-height: 1.55; }
-  a { color: inherit; text-decoration: none; border-bottom: 0.5pt solid rgba(216,120,79,0.55); }
-  .page { width: 210mm; height: 297mm; padding: 11mm 16mm 10mm; background: var(--ink); page-break-after: always; overflow: hidden; display: flex; flex-direction: column; }
+  body { background: #fff; color: #16181D; font-family: Onest, Arial, sans-serif; font-size: 9.8pt; line-height: 1.5; }
+  a { color: inherit; text-decoration: none; border-bottom: 0.7pt solid #FFC21A; }
+  p, li { text-wrap: pretty; } main p + p { margin-top: 1.5mm; }
+  .page { width: 210mm; height: 297mm; page-break-after: always; overflow: hidden; display: flex; flex-direction: column; }
   .page:last-child { page-break-after: auto; }
-  .mono { font-size: 6.6pt; letter-spacing: 0.24em; text-transform: uppercase; }
-  .copper { color: var(--copper-l); }
-  .dim { color: var(--dim); }
-  .top { display: flex; justify-content: space-between; margin-bottom: 5mm; }
-  .top .dot { display: inline-block; width: 5pt; height: 5pt; border-radius: 50%; background: var(--copper); margin-right: 7pt; }
-  h1 { font-family: "Bodoni Moda", serif; font-weight: 600; font-size: 40pt; line-height: 1; letter-spacing: -0.02em; margin: 2mm 0 2mm; }
-  .lede { font-family: "Instrument Serif", serif; font-size: 13pt; line-height: 1.25; max-width: 168mm; }
-  .lede em { color: var(--copper-l); }
-  .rule { border: 0; border-top: 0.6pt solid var(--hair); margin: 4mm 0; }
-  .stats, .contact { display: grid; grid-template-columns: repeat(4, 1fr); }
-  .stats > div, .contact > div { padding: 0 4mm; border-left: 0.6pt solid var(--hair); }
-  .stats > div:first-child, .contact > div:first-child { border-left: 0; padding-left: 0; }
-  .stats b { display: block; font-family: "Bodoni Moda", serif; font-weight: 400; font-size: 23pt; line-height: 1.1; }
-  .stats b i { font-style: normal; color: var(--copper-l); }
-  .stats .mono, .contact .mono { display: block; margin: 1.5mm 0 1mm; color: var(--copper-l); }
-  .stats small { font-size: 6.6pt; color: var(--dim); }
-  .contact { margin-top: 4mm; }
-  .contact span.v { font-size: 8.6pt; }
-  .sec { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 3mm; }
-  .sec .n { color: var(--copper-l); margin-right: 8pt; }
-  .sec i { font-family: "Instrument Serif", serif; font-size: 11pt; color: var(--dim); }
-  h2 { font-family: "Bodoni Moda", serif; font-weight: 600; font-size: 19pt; line-height: 1.15; margin-bottom: 2.5mm; }
-  h2 em { font-family: "Instrument Serif", serif; font-weight: 400; color: var(--copper-l); }
-  .serif p { font-family: "Instrument Serif", serif; font-size: 9.5pt; line-height: 1.36; margin-bottom: 1.6mm; color: rgba(238,231,216,0.92); }
-  .tagbox { display: inline-block; border: 0.6pt solid var(--hair); padding: 2.4mm 4mm; margin-top: 2mm; }
-  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
-  .card { border: 0.6pt solid var(--hair); padding: 3.2mm 4mm; min-height: 18mm; }
-  .card .mono { color: var(--copper-l); display: block; margin-bottom: 1.5mm; }
-  .card b { display: block; font-family: "Bodoni Moda", serif; font-weight: 600; font-size: 12.5pt; line-height: 1.2; margin-bottom: 1.5mm; }
-  .card small { font-size: 6.9pt; color: var(--dim); display: block; line-height: 1.45; }
-  blockquote { border-left: 2pt solid var(--copper); padding: 1mm 0 1mm 5mm; }
-  blockquote p { font-family: "Instrument Serif", serif; font-size: 12.5pt; line-height: 1.4; margin-bottom: 3mm; }
-  .job { padding: 4.5mm 0; border-top: 0.6pt solid var(--hair); }
-  .job:first-of-type { border-top: 0; padding-top: 0; }
-  .job header { display: flex; justify-content: space-between; align-items: baseline; gap: 6mm; margin-bottom: 2mm; }
-  .job h3 { font-family: "Bodoni Moda", serif; font-weight: 600; font-size: 11.5pt; }
-  .job header span { white-space: nowrap; }
-  .job h3 em { font-family: "Instrument Serif", serif; font-weight: 400; color: var(--copper-l); }
-  .job ul { list-style: none; }
-  .job li { position: relative; padding-left: 5mm; margin-bottom: 1.3mm; }
-  .job li::before { content: ""; position: absolute; left: 0.6mm; top: 1.5mm; width: 4pt; height: 4pt; border: 0.7pt solid var(--copper-l); transform: rotate(45deg); }
-  .stack { display: grid; grid-template-columns: 44mm 1fr; padding: 3.6mm 0; border-top: 0.6pt solid var(--hair); }
-  .stack:first-of-type { border-top: 0; padding-top: 0; }
-  .stack .k { color: var(--copper-l); }
-  .stack .k i { display: block; font-family: "Instrument Serif", serif; font-size: 8.5pt; letter-spacing: 0; text-transform: none; color: var(--dim); margin-top: 1mm; }
-  .cred { display: grid; grid-template-columns: 1fr 1fr; gap: 10mm; }
-  .cred h4 { color: var(--copper-l); font-weight: 700; margin-bottom: 2mm; }
-  .cred .row { display: flex; justify-content: space-between; padding: 1.9mm 0; border-bottom: 0.6pt dotted var(--hair); }
-  .cred .row span:last-child { color: var(--copper-l); }
-  .close { margin-top: auto; border-left: 2pt solid var(--copper); background: rgba(238,231,216,0.04); padding: 5mm 6mm; }
-  .close p { font-family: "Instrument Serif", serif; font-style: italic; font-size: 10.5pt; color: var(--copper-l); }
-  .foot { text-align: center; margin-top: 5mm; color: var(--dim); line-height: 2; }
-  .grow { flex: 1; }
+  .hero { padding: 11mm 13mm 8mm; display: flex; justify-content: space-between; align-items: end; background: radial-gradient(60% 150% at 100% 100%, #ffdf85, rgba(255,223,133,0)), #f7f7f9; }
+  h1 { font-size: 34pt; font-weight: 600; line-height: 1.05; }
+  .role { font-size: 13pt; font-weight: 500; color: #8F5F00; margin-top: 1.5mm; }
+  .contact { text-align: right; font-size: 9.2pt; line-height: 1.75; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3.5mm; padding: 6mm 13mm 0; }
+  .stats div { border-radius: 4mm; background: #f4f4f7; padding: 3.2mm 4mm; }
+  .stats div:first-child { background: #FFC21A; }
+  .stats b { display: block; font-size: 19pt; font-weight: 600; line-height: 1.2; }
+  .stats span { display: block; font-size: 8.2pt; line-height: 1.35; color: #4a4f59; }
+  .stats div:first-child span { color: #16181D; }
+  /* The main column comes first in the file, so hiring software reads experience before the side column. */
+  .cols { flex: 1; display: grid; grid-template-columns: 60mm 1fr; gap: 7mm; padding: 7mm 13mm 11mm; }
+  main, aside { grid-row: 1; display: flex; flex-direction: column; justify-content: space-between; }
+  main { grid-column: 2; } aside { grid-column: 1; border-right: 0.8pt solid #E3E4E8; padding-right: 4mm; }
+  h2 { font-size: 13pt; font-weight: 600; margin-bottom: 2.2mm; }
+  h3 { font-size: 10.6pt; font-weight: 600; }
+  .job { margin-bottom: 5.5mm; } .job:last-child { margin-bottom: 0; }
+  .job header, .row { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+  .d { font-size: 8.8pt; color: #5B606B; white-space: nowrap; } .co { color: #8F5F00; font-weight: 500; margin-bottom: 1mm; }
+  ul { padding-left: 4mm; } li { margin-bottom: 0.8mm; } li::marker { color: #C98A00; }
+  .tags { line-height: 1; } .tags span { display: inline-block; border: 0.7pt solid #c9cbd2; border-radius: 9mm; padding: 1mm 2.1mm; margin-bottom: 1.3mm; font-size: 8.2pt; line-height: 1.25; }
+  .bars { display: flex; align-items: end; gap: 0.9mm; height: 20mm; } .bars i { flex: 1; background: #FFC21A; border-radius: 0.6mm 0.6mm 0 0; }
+  .ends { display: flex; justify-content: space-between; font-size: 8.3pt; font-weight: 600; margin-top: 1mm; } .note { font-size: 8pt; color: #5B606B; }
+  .row { padding: 0.9mm 0; font-size: 8.9pt; } .row span:last-child { color: #5B606B; }
+  blockquote { border-left: 1.2mm solid #FFC21A; padding-left: 5mm; font-size: 10.6pt; font-weight: 500; }
+  blockquote span { display: block; font-size: 8.6pt; font-weight: 400; color: #5B606B; margin-top: 1mm; }
+  .proof { background: radial-gradient(70% 130% at 100% 100%, #ffdf85, rgba(255,223,133,0)), #f4f4f7; border-radius: 5mm; padding: 6.5mm 7mm; } .proof ul { list-style: none; padding: 0; } .proof li { margin: 0 0 2.6mm; }
 </style>
 </head>
 <body>
-
-<!-- ═════════════ PAGE 1 ═════════════ -->
 <section class="page">
-  <div class="top mono"><span><span class="dot"></span>Available for full-time and projects · Remote</span><span class="dim">CV · 2026</span></div>
-  <p class="mono dim">SEO &amp; AEO Specialist · Website Builder · Dhaka, remote worldwide</p>
-  <h1>Muraduzzaman</h1>
-  <p class="lede"><em>I build websites that get found</em> — on Google and in AI answers. SEO, AEO and website building from one person.</p>
-  <hr class="rule">
+  <div class="hero">
+    <div><h1>Muraduzzaman</h1><p class="role">SEO, AEO &amp; GEO Specialist, Website Builder</p></div>
+    <div class="contact"><a href="mailto:mjrifat54@gmail.com">mjrifat54@gmail.com</a><br><a href="https://wa.me/8801917286515">WhatsApp +880 1917 286 515</a><br><a href="https://mjrifat.com/">mjrifat.com</a> · <a href="https://www.linkedin.com/in/md-muraduzzaman-4a581410a/">LinkedIn</a> · <a href="https://www.upwork.com/freelancers/~018280ef5078222f43">Upwork</a> · <a href="https://github.com/MuraduzzamanRifat">GitHub</a><br>Dhaka (GMT+6), remote worldwide</div>
+  </div>
   <div class="stats">
-    <div><b>250K<i>+</i></b><span class="mono">Google clicks</span><small>2026, three client sites · Search Console</small></div>
-    <div><b>+787<i>%</i></b><span class="mono">Click growth</span><small>a site I built · ten months</small></div>
-    <div><b>#1</b><span class="mono">Google USA</span><small>buying keyword · Image Retouching Lab</small></div>
-    <div><b>5.0</b><span class="mono">Upwork rating</span><small>kept full-time since 2023</small></div>
+    <div><b>+787%</b><span>Google clicks in ten months, a site I built</span></div>
+    <div><b>250K+</b><span>Google clicks in 2026, three client sites</span></div>
+    <div><b>#1</b><span>in Google USA, Image Retouching Lab</span></div>
+    <div><b>5.0</b><span>Upwork rating, same US client since 2023</span></div>
   </div>
-  <div class="contact">
-    <div><span class="mono">Phone · WhatsApp</span><span class="v"><a href="tel:+8801917286515">+880 1917 286 515</a><br><a href="https://wa.me/8801917286515">Chat on WhatsApp</a></span></div>
-    <div><span class="mono">Email</span><span class="v"><a href="mailto:mjrifat54@gmail.com">mjrifat54@gmail.com</a></span></div>
-    <div><span class="mono">Portfolio</span><span class="v"><a href="https://mjrifat.com/work/">mjrifat.com/work</a><br><a href="https://mjrifat.com/">mjrifat.com</a></span></div>
-    <div><span class="mono">Profiles</span><span class="v"><a href="https://www.upwork.com/freelancers/~018280ef5078222f43">Upwork</a> · <a href="https://www.linkedin.com/in/md-muraduzzaman-4a581410a/">LinkedIn</a> · <a href="https://github.com/MuraduzzamanRifat">GitHub</a></span></div>
-  </div>
-  <hr class="rule">
-  <div class="sec"><span class="mono"><span class="n">01</span>Summary</span><i>What I do, in short</i></div>
-  <h2>I build the website, <em>then make it rank.</em></h2>
-  <div class="serif">
-    <p>SEO and AEO specialist with 5+ years of experience, who also builds the websites. Today I am Senior SEO Specialist at JK Lifestyle Ltd in Dhaka, where I built two of the group’s websites from zero and run search for three.</p>
-    <p><strong>SEO</strong> gets a site onto the first page of Google. <strong>AEO</strong> (answer engine optimization) makes it the answer people see in Google’s answer boxes, AI Overviews and ChatGPT. <strong>Website building</strong> on WordPress, Elementor Pro and Shopify means the site is fast, clear and ready for both from day one.</p>
-    <p>In 2026 the three sites I run got 250,451 clicks from Google, with 2,569 searches in the top 10. Every number here comes from Google Search Console or a public check, and the full case studies are at mjrifat.com/work.</p>
-  </div>
-  <div><span class="tagbox mono"><span class="copper">SEO · AEO · Website building</span> — from the first page built to the first page of Google</span></div>
-  <hr class="rule">
-  <div class="sec"><span class="mono"><span class="n">02</span>Key results</span><i>With proof</i></div>
-  <div class="cards">
-    <div class="card"><span class="mono">Growth</span><b>136 → 1,206 clicks a month</b><small>Health Revolution, a site I built · Jan to Nov 2026</small></div>
-    <div class="card"><span class="mono">Answers</span><b>96% in the top 10</b><small>JK Lifestyle question searches · AEO</small></div>
-    <div class="card"><span class="mono">Local</span><b>#1 on Google Maps</b><small>five London print searches · Print Britannia</small></div>
-    <div class="card"><span class="mono">Recognition</span><b>Top Performer of the Month</b><small>JK Lifestyle Ltd · July 2025</small></div>
-    <div class="card"><span class="mono">Website speed</span><b>95 / 100 Lighthouse</b><small>client mobile site · third-party verified</small></div>
-    <div class="card"><span class="mono">AI search</span><b>17,600+ AI clicks</b><small>from Google AI features, since May 2026</small></div>
+  <div class="cols">
+    <main>
+      <div><h2>Profile</h2><p>SEO, AEO and GEO specialist with 7+ years of experience, who also builds the websites. Open to full-time roles and projects.</p><p><b>SEO</b> gets a site onto the first page of Google. <b>AEO</b> (answer engine optimization) makes it the answer people see in Google’s answer boxes, AI Overviews and ChatGPT. <b>GEO</b> (generative engine optimization) gets it cited by AI assistants. <b>Website building</b> makes the site fast, clear and ready for all three from day one.</p></div>
+      <div><h2>Experience</h2>
+<article class="job"><header><h3>Senior SEO Specialist</h3><span class="d">Jun 2025 – Present</span></header><p class="co">JK Lifestyle Ltd, Dhaka</p><ul><li>Built the JK Lifestyle and Health Revolution websites from zero (WordPress, Elementor Pro) and run SEO and AEO for three group sites.</li><li>Grew Health Revolution from 136 to 1,206 Google clicks a month (+787%) and JK Lifestyle by 116% in 2026.</li><li>Lifted Ultimate Organic Life, an online store I manage, from an average Google position of 14.6 to 7.0 in one year.</li><li>Three sites together in 2026: 250,451 Google clicks, 2,569 searches in the top 10, and 17,600+ clicks from Google AI features since May.</li><li>96% of JK Lifestyle’s question searches rank in the top 10. Named Top Performer of the Month, July 2025.</li></ul></article>
+<article class="job"><header><h3>Freelance SEO Specialist</h3><span class="d">Jul 2023 – Present</span></header><p class="co">Upwork and direct clients</p><ul><li>5.0 Upwork rating; one US client has kept me on since July 2023.</li><li>SEO, AEO, GEO and content for a long-term US client and other direct clients.</li><li>Optimized WordPress and Shopify sites for speed (Core Web Vitals) and search.</li></ul></article>
+<article class="job"><header><h3>SEO Specialist, short contract</h3><span class="d">Mar 2025 – Jun 2025</span></header><p class="co">Funky Kittens, UK</p><ul><li>Google Merchant Center, local SEO and link building for an online clothing and gift shop.</li></ul></article>
+      </div>
+    </main>
+    <aside>
+      <div><h2>Growth I can show</h2><div class="bars" role="img" aria-label="Health Revolution, Google clicks a month, January to November 2026: from 136 to 1,206"><i style="height:2.3mm"></i><i style="height:3.0mm"></i><i style="height:2.8mm"></i><i style="height:6.6mm"></i><i style="height:7.3mm"></i><i style="height:10.6mm"></i><i style="height:8.9mm"></i><i style="height:17.8mm"></i><i style="height:14.1mm"></i><i style="height:18.5mm"></i><i style="height:20.0mm"></i></div><p class="ends"><span>Jan: 136</span> <span>Nov: 1,206</span></p><p class="note">Google clicks a month in 2026, Health Revolution. Source: Search Console.</p></div>
+<div><h2>SEO</h2><p class="tags"><span>Technical SEO</span> <span>On-page SEO</span> <span>Keyword research</span> <span>Search intent</span> <span>Competitor analysis</span> <span>Internal links</span> <span>Schema markup</span> <span>Local SEO</span> <span>Google Business Profile</span> <span>E-commerce SEO</span> <span>Merchant Center</span> <span>Link building</span> <span>Guest posts</span> <span>Core Web Vitals</span></p></div>
+<div><h2>AEO</h2><p class="tags"><span>GEO, cited in AI answers</span> <span>Google AI Overviews</span> <span>Featured snippets</span> <span>ChatGPT</span> <span>Gemini</span> <span>Perplexity</span> <span>Question-led content</span> <span>FAQ and how-to data</span> <span>llms.txt</span> <span>E-E-A-T</span></p></div>
+    </aside>
   </div>
 </section>
 
-<!-- ═════════════ PAGE 2 ═════════════ -->
 <section class="page">
-  <div class="sec"><span class="mono"><span class="n">03</span>Experience</span><i>Most recent first</i></div>
-
-  <article class="job">
-    <header><h3>Senior SEO Specialist <em>— JK Lifestyle Ltd, Dhaka</em></h3><span class="mono dim">Jun 2025 – Present</span></header>
-    <ul>
-      <li>Built the JK Lifestyle and Health Revolution websites from zero (WordPress, Elementor Pro) and run SEO and AEO for three group sites.</li>
-      <li>Grew Health Revolution from 136 to 1,206 Google clicks a month (+787%) and JK Lifestyle by 116% in 2026.</li>
-      <li>Lifted the online store from an average Google position of 14.6 to 7.0 in one year.</li>
-      <li>Named Top Performer of the Month in July 2025.</li>
-    </ul>
-  </article>
-  <article class="job">
-    <header><h3>Freelance SEO Specialist <em>— Upwork &amp; direct clients</em></h3><span class="mono dim">Jul 2023 – Present</span></header>
-    <ul>
-      <li>5.0 Upwork rating; one US client has kept me on full-time since July 2023.</li>
-      <li>SEO, AEO and content for clients in the US, UK, Germany, France, Turkey and Sweden.</li>
-      <li>Optimized WordPress and Shopify sites for speed (Core Web Vitals) and search.</li>
-    </ul>
-  </article>
-  <article class="job">
-    <header><h3>SEO Specialist, short contract <em>— Funky Kittens, UK</em></h3><span class="mono dim">Mar 2025 – Jun 2025</span></header>
-    <ul>
-      <li>Google Merchant Center, local SEO and link building for an online clothing and gift shop.</li>
-    </ul>
-  </article>
-  <article class="job">
-    <header><h3>Local SEO &amp; Digital Marketing Specialist <em>— Print Britannia, London</em></h3><span class="mono dim">Mar 2021 – Jun 2025</span></header>
-    <ul>
-      <li>Took a well-known print shop from almost no Google visibility to #1 on Google Maps for five local searches (checked Dec 2026).</li>
-      <li>Built 34 local area pages and 56 buying guides; improved the Google Business Profile, citations and guest-post links.</li>
-      <li>Also ran Google Ads, social media and email campaigns, with reporting in Analytics, Search Console and Semrush.</li>
-    </ul>
-  </article>
-  <article class="job">
-    <header><h3>SEO &amp; Digital Marketing Specialist <em>— Image Retouching Lab</em></h3><span class="mono dim">Jan 2019 – Mar 2021</span></header>
-    <ul>
-      <li>Took a new website to #1 in Google USA for “best clipping path service” in about two years.</li>
-      <li>Rebuilt the main service page, published 50+ guides and country pages, and led the team running campaigns.</li>
-    </ul>
-  </article>
-
-  <div class="grow"></div>
-  <blockquote>
-    <p>“As someone who has spent over $120,000 on Upwork and hired over 250 providers, I can confidently say that Muraduz stands out as an exceptional provider. … He consistently completes tasks well ahead of schedule, surpassing my expectations every time.”</p>
-    <span class="mono dim">MyTown Mysteries — verified Upwork client · 5.0 rating</span>
-  </blockquote>
-</section>
-
-<!-- ═════════════ PAGE 3 ═════════════ -->
-<section class="page">
-  <div class="sec"><span class="mono"><span class="n">04</span>Skills</span><i>Three areas, one person</i></div>
-  <div class="stack"><span class="mono k">SEO<i>main skill</i></span><span>Technical SEO · on-page SEO · keyword and search-intent research · competitor analysis · site structure and internal links · schema markup · local SEO and Google Business Profile · e-commerce SEO and Google Merchant Center · link building and guest posts · Core Web Vitals</span></div>
-  <div class="stack"><span class="mono k">AEO<i>answers and AI search</i></span><span>Question-led content · FAQ and how-to structured data · featured snippets · Google AI Overviews · visibility in ChatGPT, Gemini and Perplexity · llms.txt · E-E-A-T and author pages</span></div>
-  <div class="stack"><span class="mono k">Website building<i>built for search</i></span><span>WordPress + Elementor Pro · Shopify · landing pages that convert · mobile-first, fast pages · booking and contact flows · Bangla and English sites</span></div>
-  <div class="stack"><span class="mono k">Tools<i>daily</i></span><span>Google Search Console · GA4 · Looker Studio · Ahrefs · Semrush · Screaming Frog · Google Ads</span></div>
-  <hr class="rule">
-  <div class="sec"><span class="mono"><span class="n">05</span>Education &amp; training</span><i>Certificates and languages</i></div>
-  <div class="cred">
-    <div>
-      <h4 class="mono">Certifications</h4>
-      <div class="row"><span>Semrush Academy — SEO Crash Course with Brian Dean</span><span>2024</span></div>
-      <div class="row"><span>HubSpot Academy — SEO Certification Course</span><span>2024</span></div>
-      <div class="row"><span>UY Lab, Dhaka — SEO Specialist Course (6 months)</span><span>2018</span></div>
-    </div>
-    <div>
-      <h4 class="mono">Education</h4>
-      <div class="row"><span>LLB — Bangladesh Islami University, Dhaka</span><span>2019</span></div>
-      <div class="row"><span>HSC — Khilgaon Model University College</span><span>2015</span></div>
-      <div class="row"><span>SSC — Haider Ali School and College</span><span>2013</span></div>
-      <h4 class="mono" style="margin-top:5mm;">Languages</h4>
-      <div class="row"><span>Bangla</span><span>Native</span></div>
-      <div class="row"><span>English</span><span>Professional</span></div>
-      <div class="row"><span>Hindi</span><span>Conversational</span></div>
-    </div>
+  <div class="cols" style="padding-top:13mm">
+    <main>
+      <div><h2>Experience, continued</h2>
+<article class="job"><header><h3>Local SEO &amp; Digital Marketing Specialist</h3><span class="d">Mar 2021 – Jun 2025</span></header><p class="co">Print Britannia, London</p><ul><li>Took a well-known print shop from almost no Google visibility to #1 on Google Maps for five local searches (checked Dec 2026).</li><li>Built 34 local area pages and 56 buying guides; improved the Google Business Profile, citations and guest-post links.</li><li>Also ran Google Ads, social media and email campaigns, with reporting in Analytics, Search Console and Semrush.</li></ul></article>
+<article class="job"><header><h3>SEO &amp; Digital Marketing Specialist</h3><span class="d">Jan 2019 – Mar 2021</span></header><p class="co">Image Retouching Lab</p><ul><li>Took a new website to #1 in Google USA for “best clipping path service” in about two years.</li><li>Rebuilt the main service page, published 50+ guides and country pages, and led the team running campaigns.</li></ul></article>
+      </div>
+      <div><h2>What a client says</h2><blockquote>“As someone who has spent over $120,000 on Upwork and hired over 250 providers, I can confidently say that Muraduz stands out as an exceptional provider. … He consistently completes tasks well ahead of schedule, surpassing my expectations every time.”<span>MyTown Mysteries, verified Upwork client, 5.0 rating</span></blockquote></div>
+      <div class="proof"><h2>See the proof before we talk</h2><ul><li><b>Health Revolution:</b> 136 to 1,206 clicks a month<br><a href="https://mjrifat.com/work/health-revolution/">mjrifat.com/work/health-revolution</a></li><li><b>JK Lifestyle:</b> 116% more clicks in nine months<br><a href="https://mjrifat.com/work/jk-lifestyle/">mjrifat.com/work/jk-lifestyle</a></li><li><b>Ultimate Organic Life:</b> position 14.6 to 7.0<br><a href="https://mjrifat.com/work/ultimate-organic-life/">mjrifat.com/work/ultimate-organic-life</a></li><li><b>Print Britannia:</b> #1 on the map, five searches<br><a href="https://mjrifat.com/work/print-britannia/">mjrifat.com/work/print-britannia</a></li><li><b>Image Retouching Lab:</b> #1 in Google USA<br><a href="https://mjrifat.com/work/image-retouching-lab/">mjrifat.com/work/image-retouching-lab</a></li></ul></div>
+    </main>
+    <aside>
+<div><h2>Website building</h2><p class="tags"><span>WordPress</span> <span>Elementor Pro</span> <span>Shopify</span> <span>Landing pages</span> <span>Mobile-first</span> <span>Fast pages</span> <span>Booking flows</span> <span>Contact flows</span> <span>Bangla and English sites</span></p></div>
+<div><h2>Tools</h2><p class="tags"><span>Search Console</span> <span>GA4</span> <span>Looker Studio</span> <span>Ahrefs</span> <span>Semrush</span> <span>Screaming Frog</span> <span>Google Ads</span></p></div>
+<div><h2>Certifications</h2><div class="row"><span>Semrush Academy, SEO Crash Course with Brian Dean</span><span>2024</span></div><div class="row"><span>HubSpot Academy, SEO Certification Course</span><span>2024</span></div><div class="row"><span>UY Lab, Dhaka, six-month SEO Specialist Course</span><span>2018</span></div></div>
+<div><h2>Education</h2><div class="row"><span>LLB, Bangladesh Islami University, Dhaka</span><span>2019</span></div><div class="row"><span>HSC, Khilgaon Model University College</span><span>2015</span></div><div class="row"><span>SSC, Haider Ali School and College</span><span>2013</span></div></div>
+<div><h2>Languages</h2><p>Bangla (native)<br>English (professional)<br>Hindi (conversational)</p></div>
+    </aside>
   </div>
-  <div class="close">
-    <h2 style="font-size:15pt;margin-bottom:1.5mm;">See the proof before we talk.</h2>
-    <p>Case studies with Search Console screenshots, before and after: <a href="https://mjrifat.com/work/">mjrifat.com/work</a>.</p>
-  </div>
-  <p class="foot mono">Dhaka (GMT+6), remote worldwide · <a href="https://mjrifat.com/">mjrifat.com</a> · <a href="mailto:mjrifat54@gmail.com">mjrifat54@gmail.com</a> · <a href="https://wa.me/8801917286515">WhatsApp +880 1917 286 515</a><br><a href="https://www.upwork.com/freelancers/~018280ef5078222f43">Upwork 5.0</a> · <a href="https://www.linkedin.com/in/md-muraduzzaman-4a581410a/">LinkedIn</a> · <a href="https://github.com/MuraduzzamanRifat">GitHub /MuraduzzamanRifat</a></p>
 </section>
-
 </body>
 </html>
