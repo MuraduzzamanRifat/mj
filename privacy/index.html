@@ -5,22 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com; connect-src 'self' https://www.google.com https://formsubmit.co https://api.web3forms.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; form-action 'self' https://formsubmit.co; base-uri 'self';">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<!-- Google Analytics (GA4) -->
+<!-- Google Tag Manager (loads GA4) -->
 <script>
-/* Load Google Analytics once the page has finished loading, so it never delays first paint. */
+/* Load Tag Manager once the page has finished loading, so it never delays first paint. */
 window.addEventListener('load', function () {
   var go = function () {
+    window.dataLayer = window.dataLayer || [];
     dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
-    ['gtag/js?id=G-KVC10TQP39', 'gtm.js?id=GTM-WKW6ZV7G'].forEach(function (f) { var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/' + f; document.head.appendChild(s); });
+    var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-WKW6ZV7G'; document.head.appendChild(s);
   };
   if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 3000 }); else setTimeout(go, 1);
 });
-</script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-KVC10TQP39');
 </script>
 <title>Privacy Policy — Muraduzzaman</title>
 <meta name="description" content="Privacy policy for mjrifat.com: Google Analytics 4 measures aggregate traffic with first-party cookies, and the contact form sends me only what you type." />
@@ -104,7 +99,7 @@ window.addEventListener('load', function () {
       <p>This website, <strong>mjrifat.com</strong>, is the personal portfolio of Muraduzzaman (MJ Rifat), an independent SEO / AEO / GEO specialist based in Dhaka, Bangladesh. Questions about this policy or your data: <a href="mailto:mjrifat54@gmail.com">mjrifat54@gmail.com</a>.</p>
 
       <h2>Analytics &amp; cookies</h2>
-      <p>This site uses <strong>Google Analytics 4 (GA4)</strong>, loaded directly and through <strong>Google Tag Manager</strong>, to measure aggregate traffic — which pages are visited, rough location (country/city), device type, and how visitors arrive. GA4 sets first-party cookies and processes this data through Google acting as a processor. I use it only to learn which content is useful — not to identify you personally, and never for advertising or cross-site retargeting.</p>
+      <p>This site uses <strong>Google Analytics 4 (GA4)</strong>, loaded through <strong>Google Tag Manager</strong>, to measure aggregate traffic — which pages are visited, rough location (country/city), device type, and how visitors arrive. GA4 sets first-party cookies and processes this data through Google acting as a processor. I use it only to learn which content is useful — not to identify you personally, and never for advertising or cross-site retargeting.</p>
       <p>There is no login and no account. If you'd prefer not to be measured, use your browser's tracking protection, an analytics/ad blocker, or Google's <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Analytics opt-out add-on</a>. This site does not run advertising or cross-site retargeting.</p>
 
       <h2>What I collect, and only when you send it</h2>

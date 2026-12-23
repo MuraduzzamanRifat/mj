@@ -5,22 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com; connect-src 'self' https://www.google.com https://formsubmit.co https://api.web3forms.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; form-action 'self' https://formsubmit.co; base-uri 'self';">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<!-- Google Analytics (GA4) -->
+<!-- Google Tag Manager (loads GA4) -->
 <script>
-/* Load Google Analytics once the page has finished loading, so it never delays first paint. */
+/* Load Tag Manager once the page has finished loading, so it never delays first paint. */
 window.addEventListener('load', function () {
   var go = function () {
+    window.dataLayer = window.dataLayer || [];
     dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
-    ['gtag/js?id=G-KVC10TQP39', 'gtm.js?id=GTM-WKW6ZV7G'].forEach(function (f) { var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/' + f; document.head.appendChild(s); });
+    var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-WKW6ZV7G'; document.head.appendChild(s);
   };
   if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 3000 }); else setTimeout(go, 1);
 });
-</script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-KVC10TQP39');
 </script>
 <title>Muraduzzaman (MJ Rifat) | SEO, AEO &amp; GEO Specialist, Dhaka</title>
 <meta name="description" content="Muraduzzaman, known as MJ Rifat, is an SEO, AEO and GEO specialist in Dhaka. 7+ years of getting websites found on Google and in AI answers. See the results." />
