@@ -390,5 +390,17 @@
   <p class="ft-end"><span>© 2026 Muraduzzaman. Dhaka, Bangladesh.</span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></p>
 </div></footer>
 <a class="wa" href="https://wa.me/8801917286515" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+/* The form service can take a minute to answer. Say so, or the page looks stuck. */
+(function () {
+  var f = document.querySelector('form[action*="formsubmit"]'), b = f.querySelector('[type=submit]'), label = b.textContent, note;
+  f.addEventListener('submit', function () {
+    b.disabled = true; b.textContent = 'Sending…';
+    if (!note) { note = document.createElement('p'); note.setAttribute('role', 'status'); note.style.cssText = 'margin:0;font-size:16px;color:#5b606b'; f.appendChild(note); }
+    note.textContent = 'Sending. This can take up to a minute, so please keep this page open.';
+  });
+  addEventListener('pageshow', function (e) { if (e.persisted) { b.disabled = false; b.textContent = label; if (note) note.textContent = ''; } });
+})();
+</script>
 </body>
 </html>
