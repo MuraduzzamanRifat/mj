@@ -338,11 +338,11 @@
   }
 
   form.addEventListener('submit', async (e) => {
+    e.preventDefault(); // first: the form is novalidate, so an early return would send it half empty
     if (!form.checkValidity()) {
       form.reportValidity();
       return;
     }
-    e.preventDefault();
 
     const botReason = isBotSubmission();
     if (botReason) {
