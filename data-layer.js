@@ -1,4 +1,4 @@
-/* Data layer and Google Tag Manager for mjrifat.com. GA4 is loaded by the container GTM-WKW6ZV7G, not here.
+/* Data layer for mjrifat.com. Google Tag Manager (GTM-WKW6ZV7G) is loaded in the head of every page, and it loads GA4.
    Never put names, emails, phone numbers or message text in an event.
 
    generate_lead     a message was really sent       form_name, project_type, budget_range, timeline
@@ -25,7 +25,7 @@ function gtag() { dataLayer.push(arguments); }
   var cvFor = here.type === 'cv' && (location.search.match(/[?&]for=([a-z0-9-]{1,40})(?:&|$)/i) || [])[1] || undefined;
   function send(name, data) { gtag('event', name, Object.assign({ content_group: group, cv_for: cvFor }, data)); }
 
-  /* Page details, ready before Tag Manager starts */
+  /* Page details. Tag Manager can start before this, so a tag that needs them must wait for DOM Ready. */
   dataLayer.push({ page_type: here.type, page_name: here.name || here.type, content_group: group, page_language: document.documentElement.lang });
 
   /* Clicks */
@@ -81,13 +81,4 @@ function gtag() { dataLayer.push(arguments); }
   }
   addEventListener('scroll', depth, { passive: true });
   if (here.name) setTimeout(function () { stayed = true; read(); }, 30000);
-
-  /* Load Tag Manager once the page has finished loading, so it never delays first paint. */
-  addEventListener('load', function () {
-    var go = function () {
-      dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
-      var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-WKW6ZV7G'; document.head.appendChild(s);
-    };
-    if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 3000 }); else setTimeout(go, 1);
-  });
 })();
