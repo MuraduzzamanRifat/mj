@@ -361,7 +361,7 @@
         headers: { Accept: 'application/json' },
       });
       if (!res.ok) throw new Error('Submit failed: ' + res.status);
-      if (window.trackLead) trackLead();
+      if (window.trackLead) trackLead(form);
       form.reset();
       form.hidden = true;
       success.hidden = false;
