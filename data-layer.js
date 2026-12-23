@@ -1,4 +1,4 @@
-/* Data layer for mjrifat.com. Google Tag Manager (GTM-WKW6ZV7G) is loaded in the head of every page, and it loads GA4.
+/* Data layer for mjrifat.com. Google Tag Manager (GTM-WKTX7C5F) is loaded in the head of every page, and it loads GA4.
    Never put names, emails, phone numbers or message text in an event.
 
    generate_lead     a message was really sent       form_name, project_type, budget_range, timeline
