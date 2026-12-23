@@ -9,7 +9,10 @@
 <script>
 /* Load Google Analytics once the page has finished loading, so it never delays first paint. */
 window.addEventListener('load', function () {
-  var go = function () { var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-KVC10TQP39'; document.head.appendChild(s); };
+  var go = function () {
+    dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+    ['gtag/js?id=G-KVC10TQP39', 'gtm.js?id=GTM-WKW6ZV7G'].forEach(function (f) { var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/' + f; document.head.appendChild(s); });
+  };
   if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 3000 }); else setTimeout(go, 1);
 });
 </script>
