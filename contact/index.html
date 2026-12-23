@@ -225,8 +225,8 @@
             <span class="cf-submit-label">Send inquiry</span>
             <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" fill="none" stroke-width="1.5"/></svg>
           </button>
-          <p class="cf-meta">
-            Delivered to me within seconds via an encrypted form service. No newsletter, no data sharing, no follow-up marketing — only your inquiry.
+          <p class="cf-meta" id="cfNote" role="status">
+            Delivered straight to my inbox via an encrypted form service. No newsletter, no data sharing, no follow-up marketing — only your inquiry.
           </p>
         </div>
 
@@ -293,6 +293,7 @@
   const submit  = document.getElementById('cf-submit');
   const success = document.getElementById('cfSuccess');
   const error   = document.getElementById('cfError');
+  const note    = document.getElementById('cfNote');
   const message = document.getElementById('cf-message');
   const counter = document.getElementById('cf-counter');
   const pageTs  = document.getElementById('cf-page-ts');
@@ -360,6 +361,11 @@
     submit.disabled = true;
     submit.classList.add('loading');
     error.hidden = true;
+    // The form service can take over a minute to answer.
+    const noteText = note.textContent;
+    const waitTimer = setTimeout(() => {
+      note.textContent = 'Still sending. This can take up to a minute or two, so please keep this page open.';
+    }, 4000);
     try {
       const res = await fetch(form.action, {
         method: 'POST',
@@ -378,6 +384,9 @@
       submit.classList.remove('loading');
       error.hidden = false;
       error.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    } finally {
+      clearTimeout(waitTimer);
+      note.textContent = noteText;
     }
   });
 })();
