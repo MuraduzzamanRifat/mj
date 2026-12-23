@@ -1,0 +1,19 @@
+/* Site footer, the same on every page. Two classes on purpose: wins over the older .foot rules in the page styles. */
+.foot.ft{background:radial-gradient(42% 80% at 100% 42%,#ffe9ad,#fff1c900),linear-gradient(#fff,#f7f7f9);border-top:1px solid #e3e4e8;padding:clamp(48px,6vw,84px) 0 30px;color:#16181d;font-size:17px}
+.foot.ft .in{display:block}
+.ft-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px clamp(36px,7vw,110px)}
+.foot.ft .ft-name{margin:18px 0 0;color:#16181d;font-size:clamp(26px,2.4vw,34px);line-height:1.12;font-weight:600;letter-spacing:-.035em}
+.foot.ft .ft-line{margin:12px 0 24px;max-width:36ch;color:#5b606b;font-size:18px;line-height:1.5}
+.foot.ft .ft-logo{padding:0;text-decoration:none}.ft-logo img{display:block;width:72px;height:72px}
+.foot.ft .ft-cv{display:inline-flex;align-items:center;min-height:52px;padding:6px 26px;border:1px solid #16181d;border-radius:99px;background:#16181d;color:#fff;font-weight:700;text-decoration:none}
+.foot.ft .ft-cv:hover{background:#fff;color:#16181d}
+.foot.ft nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:36px 28px}
+.foot.ft .ft-h{margin:0 0 8px;color:#16181d;font-size:17px;font-weight:700}
+.foot.ft .ft-h::after{content:"";display:block;width:26px;height:4px;margin-top:8px;border-radius:4px;background:#ffc21a}
+.foot.ft nav a{display:block;width:max-content;max-width:100%;padding:8px 0;text-decoration:none;overflow-wrap:anywhere}
+.foot.ft nav a:hover,.foot.ft .ft-end a:hover{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:#ffc21a;text-underline-offset:5px}
+.foot.ft :focus-visible{outline:3px solid #16181d;outline-offset:3px;border-radius:4px}
+.foot.ft .ft-end{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;margin:clamp(36px,4vw,56px) 0 0;padding-top:18px;border-top:1px solid #dcdde2;color:#5b606b;font-size:16px}
+.foot.ft .ft-end a{font-size:16px;padding:10px 0}
+@media(max-width:900px){.ft-top{grid-template-columns:minmax(0,1fr)}.foot.ft{background:radial-gradient(90% 34% at 100% 22%,#ffe9ad,#fff1c900),#fff}}
+@media(max-width:560px){.foot.ft nav{grid-template-columns:1fr 1fr;justify-content:stretch}.foot.ft nav div:last-child{grid-column:1/-1}}
