@@ -10,18 +10,20 @@
    faq_open          a question was opened           question
    scroll_depth      25, 50, 75 (GA4 sends 90)       percent
    content_read      75% seen and 30 seconds on the page, once
+   cv_view           the CV page was open 5 seconds  cv_for (from the link: /cv/?for=company-name)
    Each of these also carries content_group. GA4's own events (page_view, click, scroll) do not. */
 window.dataLayer = window.dataLayer || [];
 function gtag() { dataLayer.push(arguments); }
 
 (function () {
-  var SECTIONS = /^\/(work|services|journal|contact|about|start|experience)\/(?:(.+?)\/?)?$/;
+  var SECTIONS = /^\/(work|services|journal|contact|about|start|experience|cv)\/(?:(.+?)\/?)?$/;
   function page(path) {
     var m = path.replace(/index\.html$/, '').match(SECTIONS);
     return { type: path === '/' ? 'home' : m ? m[1] : 'other', name: m && m[2] || '' };
   }
   var here = page(location.pathname), group = here.type + (here.name ? '_detail' : '');
-  function send(name, data) { gtag('event', name, Object.assign({ content_group: group }, data)); }
+  var cvFor = here.type === 'cv' && (location.search.match(/[?&]for=([a-z0-9-]{1,40})(?:&|$)/i) || [])[1] || undefined;
+  function send(name, data) { gtag('event', name, Object.assign({ content_group: group, cv_for: cvFor }, data)); }
 
   /* Page details, ready before Tag Manager starts */
   dataLayer.push({ page_type: here.type, page_name: here.name || here.type, content_group: group, page_language: document.documentElement.lang });
@@ -66,6 +68,8 @@ function gtag() { dataLayer.push(arguments); }
     if (!wrong.length) setTimeout(function () { send('form_error', { form_name: here.type, field_name: wrong.join(', ') }); wrong = []; }, 50);
     if (wrong.indexOf(e.target.name) < 0) wrong.push(e.target.name);
   }, true);
+
+  if (here.type === 'cv') setTimeout(function () { send('cv_view'); }, 5000);
 
   /* Reading */
   var steps = [25, 50, 75], deep = false, stayed = false, done = false;
